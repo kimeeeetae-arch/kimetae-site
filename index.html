@@ -2,13 +2,13 @@
 <html lang="ko"><head>
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
 <meta charset="utf-8">
-<title>KIMETAE — 김이태 작가 Kim E Tae</title>
-<meta name="description" content="김이태(Kim E Tae) 작가 — 회화와 글, 영상, 공간으로 이야기를 만드는 시각예술가(다원). 프로젝트 아카이브, 비평·서문, 작가노트, CV.">
+<title>김이태 작가 | 다원예술가 Kim E Tae — 회화·글·프로젝트 아카이브</title>
+<meta name="description" content="다원예술가 김이태(Kim E Tae) 작가의 공식 홈페이지. 회화·글·영상·공간으로 이야기를 만드는 작가의 프로젝트 아카이브, 작품, 이야기, 비평·서문, 작가노트, CV.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="google-site-verification" content="fdKRugVD6o6QT93-IfbzCxF9sdb9Dyfhzc9Q98sieJM" />
 <link rel="canonical" href="https://kimetae-site.kimeeeetae.workers.dev/">
 <meta property="og:type" content="website"><meta property="og:title" content="김이태 Kim E Tae — 시각예술가"><meta property="og:description" content="회화와 글, 영상, 공간으로 이야기를 만드는 시각예술가 김이태(Kim E Tae)의 프로젝트 아카이브."><meta property="og:url" content="https://kimetae-site.kimeeeetae.workers.dev/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"김이태","alternateName":["Kim E Tae","김이태 작가","kimetae"],"jobTitle":"시각예술가","url":"https://kimetae-site.kimeeeetae.workers.dev/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"김이태","alternateName":["Kim E Tae","김이태 작가","김이태 다원예술가","kimetae"],"jobTitle":"다원예술가","sameAs":["https://www.instagram.com/kimetae_/","https://www.opengallery.co.kr/artist/A0930/"],"url":"https://kimetae-site.kimeeeetae.workers.dev/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500&family=Inter:wght@300;400;500&display=swap">
 <style>
@@ -253,7 +253,7 @@ function home(){
 }
 function intro(V){
  var cx=V==='a',sm=V==='b',co=V==='c',fg=V==='d';
- navHtml('');document.title='kimetae — 김이태 Kim E Tae';
+ navHtml('');document.title='김이태 작가 | 다원예술가 Kim E Tae — 회화·글·프로젝트 아카이브';
  var s=23;function rnd(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
  function R(a,b){return a+rnd()*(b-a)}
  var f=function(n){return n.toFixed(1)},G=[],cur='';
@@ -342,7 +342,7 @@ function intro(V){
  app.innerHTML='<div class="intro" aria-hidden="true"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" focusable="false"><g class="ln">'+G.map(function(g){return g+'</g>'}).join('')+'</g></svg></div>'+cap+'<h1 class="sr">kimetae 김이태</h1>';
 }
 function rough(V,final){
- navHtml('');document.title='kimetae — 김이태 Kim E Tae';
+ navHtml('');document.title='김이태 작가 | 다원예술가 Kim E Tae — 회화·글·프로젝트 아카이브';
  var s=({e:5,f:17,g:29,h:41})[V]||5;function rnd(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
  function R(a,b){return a+rnd()*(b-a)}
  var f=function(n){return n.toFixed(1)},G=[],cur='',gd=0,gi=0,T=[];
@@ -395,7 +395,7 @@ function rough(V,final){
   grp(1.6);mass(980,690,60,24,0);mass(420,430,50,26,-10);mass(1380,260,40,22,25);drip(980,710,120);drip(1010,712,70);drip(420,450,110);hatch(120,600,260,100,70,10)}
  if(cur)G.push(cur);
  var vb=innerWidth<700?'380 0 760 900':'0 0 1600 900';
- var cap=final?'<div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button></div>':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
+ var cap=final?'<div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <a href="/projects/" class="txtv">텍스트로 보기</a></div>':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
  app.innerHTML='<div class="intro" aria-hidden="true"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" focusable="false"><g class="ln">'+G.map(function(g){return g+'</g>'}).join('')+'</g></svg></div>'+cap+'<h1 class="sr">kimetae 김이태</h1>';
  if(final){var bt=document.getElementById('snd');if(bt)bt.addEventListener('click',function(){rough(V,true);scratch(T)});
   try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){var c0=new AC();if(c0.state==='running'){window._ac=c0;scratch(T)}else{c0.close&&c0.close()}}}catch(e){}}
@@ -446,7 +446,7 @@ function homeText(delay){
 function stopDraw(){if(window._dstop){try{window._dstop()}catch(e){}window._dstop=null}}
 function draw(sound){
  try{if(!sound&&window._ac&&window._ac.state==='running')sound=true}catch(e){}
- stopDraw();navHtml('');document.title='kimetae — 김이태 Kim E Tae';
+ stopDraw();navHtml('');document.title='김이태 작가 | 다원예술가 Kim E Tae — 회화·글·프로젝트 아카이브';
  var DR=JSON.parse(document.getElementById('draw').textContent),W=DR.W,H=DR.H,P=40;
  DR.lines.forEach(function(o){if(o.p&&Array.isArray(o.p[0]))o.p=[].concat.apply([],o.p)});
  function gy(c){var r=parseInt(c.substr(1,2),16),g=parseInt(c.substr(3,2),16),b=parseInt(c.substr(5,2),16),l=.3*r+.59*g+.11*b,v=Math.round(Math.min(215,l*.9));return 'rgb('+v+','+v+','+v+')'}
@@ -457,7 +457,7 @@ function draw(sound){
  svg+='</g><g class="ln">';
  DR.lines.forEach(function(o,i){var p=o.p,d='M'+p[0]+' '+p[1];for(var k=2;k<p.length;k+=2)d+='L'+p[k]+' '+p[k+1];svg+='<path id="dl'+i+'" d="'+d+'" stroke-width="'+o.w+'"/>'});
  svg+='</g></svg>';
- app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <button type="button" id="vc"></button></div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
+ app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <button type="button" id="vc"></button> <a href="/projects/" class="txtv">텍스트로 보기</a></div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
  /* timeline */
  var lines=DR.lines,fills=DR.fills,LT=[],FT=[],t=0.3,SP=4200;
  lines.forEach(function(o){var du=Math.max(.1,o.l/SP);LT.push([t,du]);t+=du+.006});
