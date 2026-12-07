@@ -203,12 +203,34 @@ footer.bot{font-size:14px}
 .tw{font-size:.82em}.twn{font-size:15px}
 .hz a{font-size:17px}
 }
+
+.skip{position:absolute;left:8px;top:-80px;z-index:300;background:var(--fg);color:var(--bg);padding:12px 18px;font-size:15px;border-radius:2px}.skip:focus{top:8px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--fg);outline-offset:3px;box-shadow:0 0 0 6px var(--bg)}
+#app:focus{outline:none;box-shadow:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html{--z:1}.wrap{zoom:var(--z)}
+.a11y-read .wrap *{line-height:2!important;letter-spacing:.03em!important;word-spacing:.1em!important;text-align:left!important;font-weight:400}
+.a11y-read .wrap h1,.a11y-read .wrap h2,.a11y-read .wrap .brand{font-weight:500}
+.a11y-still *,.a11y-still *::before,.a11y-still *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.a11y-still .intro .ln path{stroke-dashoffset:0}.a11y-still .intro .ln path.blob,.a11y-still .intro .ln path.col{opacity:1}
+#a11yb{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:90;min-height:44px;padding:0 14px;background:var(--bg);color:var(--fg);border:1px solid var(--fg);font:inherit;font-size:14px;cursor:pointer}
+#a11yp{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 54px);z-index:91;width:min(320px,calc(100vw - 32px));background:var(--bg);color:var(--fg);border:1px solid var(--fg);padding:16px;font-size:15px;line-height:1.6}
+#a11yp .r{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+#a11yp button{min-height:44px;min-width:44px;padding:0 12px;background:var(--bg);color:var(--fg);border:1px solid var(--line);font:inherit;font-size:15px;cursor:pointer}
+#a11yp button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#a11yp .tg{width:100%;text-align:left;margin:0 0 8px}
+#a11yp a{text-decoration:underline;text-underline-offset:3px}
+.lb .lbx{min-width:44px;min-height:44px}
+.lb .lbp,.lb .lbn{top:50%;transform:translateY(-50%);width:48px;height:72px;background:rgba(0,0,0,.45);font-size:42px;z-index:2}
+.lb .lbp{left:6px;right:auto}.lb .lbn{right:6px}
+.acc h2{font-size:18px;margin:34px 0 10px}.acc li{margin:0 0 8px}.acc kbd{border:1px solid var(--line);padding:0 6px;font:inherit;font-size:13px}
 </style>
 <div class="wrap">
+<a class="skip" href="#" id="skip">본문으로 건너뛰기</a>
 <header class="top"><a class="brand" href="#">kimetae</a>
 <nav class="main" id="nav" aria-label="주 메뉴"></nav></header>
 <main id="app"></main>
-<footer class="bot"><span id="ft"></span><span>© 2026 김이태 Kim E Tae</span></footer>
+<footer class="bot"><span id="ft"></span><a href="#accessibility" id="fa">접근성 안내</a><span>© 2026 김이태 Kim E Tae</span></footer>
 </div>
 <script id="data" type="application/json">{
   "projects": [
@@ -3741,8 +3763,6 @@ footer.bot{font-size:14px}
         "2018, 〈Painters by Painters〉, 2W, [온라인 채널](https://indd.adobe.com/view/ed7f4e13-6eaf-404e-93d3-5ea7492d1663)",
         "2018, 〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 경기도 일대",
         "2018, 〈느슨한 빛은 그들을 밝히고자 하는 의지가 없다〉, 경기도 의왕시",
-        "2016, 〈성냥팔이 김이송〉, 인천시 일대, 인천",
-        "2016, 〈김이송의 산장데이트〉, 용추별천지펜션, 경기도 가평군",
         "2016, 〈ART VENDER_밤이오면 당신을 볼 수 없어요〉, 경기청년문화창작소, 경기도 수원시",
         "2016, 〈청년불판 : 푸른지대 내리면 다사리〉, 경기청년문화창작소, 경기도 수원시",
         "2016, 〈청년포럼 : 돈〉, 경기청년문화창작소, 경기도 수원시"
@@ -4792,7 +4812,7 @@ function draw(sound){
    else{r.setAttribute('x',bx);r.setAttribute('y',by+bh*(1-y));r.setAttribute('width',bw);r.setAttribute('height',bh*y)}}
  }
  var raf=0,alive=true,ctx=null,master=null,curNow=0;
- var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ var still=(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)||document.documentElement.classList.contains('a11y-still');
  function audio(off){
   off=off||0;
   try{var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;ctx=window._ac||(window._ac=new AC());if(ctx.resume)ctx.resume();
@@ -4904,15 +4924,22 @@ function psrc(p){return p.replace(/^\/(?=i\/)/,'')}
 function fitp(i){if(window.matchMedia&&matchMedia('(max-width:799px)').matches){i.style.width='auto';i.style.maxWidth='100%';i.style.maxHeight='78dvh';i.style.cursor='zoom-in';return}var m=(i.dataset.s||'').match(/([\d.]+)\s*[×x]\s*([\d.]+)/);if(!m)return;var a=+m[1],b=+m[2],hi=Math.max(a,b),lo=Math.min(a,b),land=i.naturalWidth>=i.naturalHeight,cm=land?hi:lo;
  var pct=Math.min(100,Math.max(8,cm/165*100));i.style.width=pct+'%';i.style.maxHeight='none';i.style.maxWidth='100%';i.style.cursor='zoom-in'}
 window.fitp=fitp;if(typeof fitc==='function')window.fitc=fitc;
-(function(){var lb=null;function close(){if(lb){lb.remove();lb=null;document.body.style.overflow=''}}
- document.addEventListener('keydown',function(ev){if(ev.key==='Escape')close()});
- document.addEventListener('click',function(ev){var t=ev.target;if(!(t&&t.tagName==='IMG'&&t.dataset&&t.dataset.z))return;
-  var src=t.dataset.o?psrc(t.dataset.o):t.currentSrc||t.src;
-  lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label','확대 보기');
-  lb.innerHTML='<img alt="'+e(t.alt)+'" src="'+e(src)+'"><div class="lbc">'+e(t.alt)+'</div><button type="button" aria-label="닫기">×</button>';
-  var li=lb.querySelector('img');li.onerror=function(){if(t.dataset.o&&li.src.indexOf(t.dataset.o)<0)li.src=t.dataset.o};
+(function(){var lb=null,op=null,list=[],idx=0;
+ function close(){if(lb){lb.remove();lb=null;document.body.style.overflow='';if(op){try{op.focus({preventScroll:true})}catch(x){}op=null}}}
+ function show(i){idx=(i+list.length)%list.length;var t=list[idx],src=t.dataset.o?psrc(t.dataset.o):t.currentSrc||t.src,li=lb.querySelector('img');
+  li.onerror=function(){if(t.dataset.o&&li.src.indexOf(t.dataset.o)<0)li.src=t.dataset.o};li.alt=t.alt;li.src=src;
+  lb.querySelector('.lbc').textContent=t.alt+(list.length>1?'  ('+(idx+1)+'/'+list.length+')':'')}
+ function open(t){list=[].slice.call(document.querySelectorAll('img[data-z]'));idx=Math.max(0,list.indexOf(t));op=t;
+  lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','확대 보기. 좌우 화살표로 이전·다음 이미지, Esc로 닫기');
+  lb.innerHTML='<img alt=""><div class="lbc" role="status"></div><button type="button" class="lbx" aria-label="닫기">×</button>'+(list.length>1?'<button type="button" class="lbp" aria-label="이전 이미지">‹</button><button type="button" class="lbn" aria-label="다음 이미지">›</button>':'');
   lb.addEventListener('click',function(e2){if(e2.target.tagName!=='IMG')close()});
-  document.body.appendChild(lb);document.body.style.overflow='hidden'});
+  var pb=lb.querySelector('.lbp'),nb=lb.querySelector('.lbn');
+  if(pb){pb.addEventListener('click',function(e3){e3.stopPropagation();show(idx-1)});nb.addEventListener('click',function(e3){e3.stopPropagation();show(idx+1)})}
+  var x0=null;lb.addEventListener('touchstart',function(e4){x0=e4.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e4){if(x0===null||list.length<2)return;var dx=e4.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(idx+(dx<0?1:-1))},{passive:true});
+  document.body.appendChild(lb);document.body.style.overflow='hidden';show(idx);lb.querySelector('.lbx').focus()}
+ document.addEventListener('keydown',function(ev){if(!lb)return;if(ev.key==='Escape')close();else if(ev.key==='ArrowLeft'&&list.length>1){ev.preventDefault();show(idx-1)}else if(ev.key==='ArrowRight'&&list.length>1){ev.preventDefault();show(idx+1)}else if(ev.key==='Tab'){ev.preventDefault();lb.querySelector('.lbx').focus()}});
+ document.addEventListener('click',function(ev){var t=ev.target;if(!(t&&t.tagName==='IMG'&&t.dataset&&t.dataset.z))return;open(t)});
  window.addEventListener('hashchange',close)})();
 var GT={'Small Language Full Language':'작은 언어, 가득 찬 언어','Burn, Pick Up':'태울 수 있다면 태워서 떠나고 싶습니다','Night Call Night Call':'야간 호출'};
 function gtr(n){for(var k in GT)if(n.indexOf(k)>=0)return GT[k];return ''}
@@ -5019,6 +5046,14 @@ function cv(){
   '<div class="st" id="note">'+
   '<h2>〈Everyday Tomorrow〉 작가노트, 2020</h2>'+(S.note||[]).map(function(b){return b.t==='p'?'<p>'+e(b.x)+'</p>':(b.t==='poem'?'<p>'+b.x.map(e).join('<br>')+'</p>':'')}).join('')+'</div>';
 }
+function acc(){
+ navHtml('');document.title='접근성 안내 — 김이태 Kim E Tae';
+ app.innerHTML='<div class="pg-h"><h1>접근성 안내</h1></div><div class="acc st"><p>이 사이트는 키보드, 스크린리더, 저시력·난독 이용자도 작품과 글을 읽을 수 있도록 계속 개선하고 있습니다.</p>'+
+ '<h2>지원 기능</h2><ul><li>화면 오른쪽 아래 <b>접근성</b> 버튼: 글자 크기 확대(최대 150%), 읽기 쉬운 글자 간격, 애니메이션 멈춤. 설정은 이 브라우저에 저장됩니다.</li><li>Tab 키를 처음 누르면 나오는 <b>본문으로 건너뛰기</b> 링크.</li><li>키보드 포커스 위치를 굵은 윤곽선으로 표시.</li><li>화면(페이지)이 바뀌면 스크린리더에 새 페이지 제목을 알리고 본문으로 포커스 이동.</li><li>글 읽기 화면의 TTS(음성 읽기). 브라우저에 설치된 음성을 사용합니다.</li><li>운영체제의 다크 모드와 \u2018동작 줄이기\u2019 설정을 따릅니다.</li></ul>'+
+ '<h2>키보드 사용법</h2><ul><li>이미지 확대: 이미지로 Tab 이동 후 <kbd>Enter</kbd> 또는 <kbd>Space</kbd></li><li>확대 보기에서 이전·다음: <kbd>←</kbd> <kbd>→</kbd> (터치는 좌우 밀기)</li><li>확대 보기 닫기: <kbd>Esc</kbd></li></ul>'+
+ '<h2>알려진 한계</h2><ul><li>작품 이미지의 대체 텍스트는 작품명·재료·크기 중심이며, 시각 묘사는 계속 보강 중입니다.</li><li>홈 화면의 드로잉 연출은 시각 중심입니다. 접근성 설정에서 애니메이션을 멈추거나 프로젝트·글 목록을 이용해 주세요.</li><li>영상에는 아직 자막·대본이 없는 것이 있습니다.</li></ul>'+
+ '<h2>문의</h2><p>접근성 문제나 개선 요청은 <a href="mailto:'+e(D.contact.email)+'" class="cvl" style="text-decoration:underline">'+e(D.contact.email)+'</a> 로 알려 주세요.</p></div>';
+}
 function contact(){
  navHtml('contact');document.title='Contact — 김이태 Kim E Tae';
  app.innerHTML='<div class="pg-h"><h1>Contact</h1></div><div class="ct"><p style="margin:0 0 18px;color:var(--mute)">'+e(D.contact.note||'')+'</p><div>Email <a href="mailto:'+e(D.contact.email)+'" id="cmail">'+e(D.contact.email)+'</a><br>Instagram <a href="https://www.instagram.com/'+e(String(D.contact.ig||'@kimetae_').replace(/^@/,''))+'/" target="_blank" rel="noopener">'+e(D.contact.ig)+'</a></div></div>';
@@ -5043,6 +5078,7 @@ function route(){
  else if(h==='#statement')statement();
  else if(h==='#cv')cv();
  else if(h==='#contact')contact();
+ else if(h==='#accessibility')acc();
  else if(h==='#projects')home();
  else if(m=h.match(/^#home-([abcd])$/))intro(m[1]);
  else if(m=h.match(/^#home-([efgh])$/))rough(m[1]);
@@ -5074,6 +5110,43 @@ window.addEventListener('hashchange',route);route();
  window.addEventListener('message',function(ev){var m=ev.data;if(!m||m.kt!=='draft'||ev.source!==window.parent)return;var a=NAMES.map(function(n){return m.files&&m.files[n]?m.files[n]:null});applyAll(a);if(m.hash&&location.hash!==m.hash)location.hash=m.hash;else route()});
 
 })();
+})();
+</script>
+<script>
+(function(){
+ var K='kt_a11y',Z=[1,1.15,1.3,1.5],st={z:0,r:0,s:0},R=document.documentElement;
+ try{var v=JSON.parse(localStorage.getItem(K)||'{}');st.z=Math.min(3,Math.max(0,+v.z||0));st.r=v.r?1:0;st.s=v.s?1:0}catch(x){}
+ function save(){try{localStorage.setItem(K,JSON.stringify(st))}catch(x){}}
+ function apply(){R.style.setProperty('--z',Z[st.z]);R.classList.toggle('a11y-read',!!st.r);R.classList.toggle('a11y-still',!!st.s)}
+ apply();
+ var app=document.getElementById('app');app.setAttribute('tabindex','-1');
+ var sk=document.getElementById('skip');sk.addEventListener('click',function(ev){ev.preventDefault();app.focus();app.scrollIntoView()});
+ /* 이미지 키보드 조작 */
+ function mark(root){[].forEach.call((root.querySelectorAll?root.querySelectorAll('img[data-z]'):[]),function(i){if(!i.hasAttribute('tabindex')){i.setAttribute('tabindex','0');i.setAttribute('role','button');if(i.alt)i.setAttribute('aria-label',i.alt+' — 크게 보기')}})}
+ mark(document);new MutationObserver(function(){mark(app)}).observe(app,{childList:true,subtree:true});
+ document.addEventListener('keydown',function(ev){var t=ev.target;if(t&&t.tagName==='IMG'&&t.dataset&&t.dataset.z&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();t.click()}});
+ /* 페이지 이동 안내 */
+ var live=document.createElement('div');live.className='sr';live.setAttribute('role','status');live.setAttribute('aria-live','polite');document.body.appendChild(live);
+ window.addEventListener('hashchange',function(){setTimeout(function(){live.textContent='';live.textContent=document.title+' 페이지로 이동했습니다';try{app.focus({preventScroll:true})}catch(x){}},300)});
+ /* 설정 패널 */
+ var b=document.createElement('button');b.type='button';b.id='a11yb';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','a11yp');b.textContent='접근성';document.body.appendChild(b);
+ var p=document.createElement('div');p.id='a11yp';p.hidden=true;p.setAttribute('role','group');p.setAttribute('aria-label','접근성 설정');
+ p.innerHTML='<div class="r"><span id="zl"></span><span><button type="button" id="zm" aria-label="글자 작게">A−</button> <button type="button" id="zp" aria-label="글자 크게">A+</button></span></div>'+
+  '<button type="button" class="tg" id="tr" aria-pressed="false">읽기 쉬운 글자 간격</button><button type="button" class="tg" id="ts" aria-pressed="false">애니메이션 멈춤</button>'+
+  '<div class="r" style="margin:6px 0 0"><button type="button" id="tz">초기화</button><a href="#accessibility" id="tl">접근성 안내</a></div>';
+ document.body.appendChild(p);
+ function q(i){return p.querySelector('#'+i)}
+ function paint(){q('zl').textContent='글자 크기 '+Math.round(Z[st.z]*100)+'%';q('tr').setAttribute('aria-pressed',st.r?'true':'false');q('ts').setAttribute('aria-pressed',st.s?'true':'false')}
+ function set(){apply();save();paint()}
+ paint();
+ q('zm').onclick=function(){if(st.z>0){st.z--;set()}};q('zp').onclick=function(){if(st.z<Z.length-1){st.z++;set()}};
+ q('tr').onclick=function(){st.r=st.r?0:1;set()};
+ q('ts').onclick=function(){st.s=st.s?0:1;set();if(!location.hash||location.hash==='#')location.reload()};
+ q('tz').onclick=function(){st.z=0;st.r=0;st.s=0;set()};
+ function tog(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')}
+ b.onclick=function(){tog(p.hidden)};
+ p.addEventListener('keydown',function(ev){if(ev.key==='Escape'){tog(false);b.focus()}});
+ q('tl').addEventListener('click',function(){tog(false)});
 })();
 </script>
 
