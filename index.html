@@ -46,7 +46,7 @@ nav.main a:hover{color:var(--fg)}
 /* project */
 .ph{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px 64px;padding:56px 0 44px}
 .ph .l{flex:1 1 520px;min-width:0}
-.ph h1{margin:10px 0 0;font-size:clamp(34px,5.2vw,68px);font-weight:300;line-height:1.14;letter-spacing:-.025em;text-wrap:balance}
+.ph h1{margin:10px 0 0;font-size:clamp(26px,3.4vw,46px);font-weight:300;line-height:1.22;letter-spacing:-.02em;text-wrap:balance;word-break:keep-all;overflow-wrap:break-word}
 .ph .sub{margin-top:14px;font-size:15px;color:var(--mute)}
 dl.meta{flex:1 1 340px;max-width:520px;min-width:0;margin:0;display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px 16px;font-size:13.5px;line-height:1.6;align-self:end}
 .mp{flex:1 1 340px;max-width:720px;min-width:0;display:flex;align-items:flex-end;gap:28px}.mp dl.meta{flex:1 1 auto;max-width:none}.pbig{margin:8px 0 56px;max-width:min(100%,560px)}.pbig img{display:block;width:100%;height:auto;cursor:zoom-in}.pbig figcaption{margin-top:12px}.pst{margin:0;flex:0 0 150px}.pst img{display:block;width:100%;height:auto;cursor:zoom-in}
@@ -82,7 +82,10 @@ figure{margin:0}
 .lb .lbc{color:#ccc;font-size:13px;line-height:1.6;max-width:640px;text-align:center;margin-top:14px}
 .lb button{position:absolute;top:max(12px,env(safe-area-inset-top,0px));right:16px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer}
 .atabs{display:flex;gap:28px;padding-top:36px;font-size:15px}.atabs a{color:var(--mute);padding-bottom:4px;border-bottom:1px solid transparent}.atabs a[aria-current]{color:var(--fg);border-color:var(--fg)}
-.pt{display:flex;flex-direction:column;align-items:center;gap:clamp(72px,14vh,150px);padding:24px 0 64px}.pt figure{width:100%;display:flex;flex-direction:column;align-items:center}.pt img{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;background:var(--line)}.pt figcaption{margin-top:14px;max-width:min(100%,640px);text-align:left;align-self:center}.yrs{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 0 0;font-size:13px;color:var(--mute)}.yrs a{border-bottom:1px solid var(--line)}.yrs button{font:inherit;background:none;border:0;padding:2px 0;color:var(--mute);cursor:pointer}.yrs button:hover{color:var(--fg);text-decoration:underline;text-underline-offset:4px}.pt .yh{align-self:flex-start;margin:0 0 calc(-1*clamp(44px,9vh,120px));scroll-margin-top:24px}.pt .n{color:var(--faint);margin-right:10px}
+.pt{display:flex;flex-direction:column;align-items:center;gap:clamp(72px,14vh,150px);padding:24px 0 64px}.pt figure{width:100%;display:flex;flex-direction:column;align-items:center}.pt.dw img{max-height:calc(100dvh - 96px);object-fit:contain}.pt img{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;background:var(--line)}.pt figcaption{margin-top:14px;max-width:min(100%,640px);text-align:left;align-self:center}.yrs{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 0 0;font-size:13px;color:var(--mute)}.yrs a{border-bottom:1px solid var(--line)}.yrs button{font:inherit;background:none;border:0;padding:2px 0;color:var(--mute);cursor:pointer}.yrs button:hover{color:var(--fg);text-decoration:underline;text-underline-offset:4px}.pt .yh{align-self:flex-start;margin:0 0 calc(-1*clamp(44px,9vh,120px));scroll-margin-top:24px}.pt .n{color:var(--faint);margin-right:10px}
+.vid{margin:44px 0 8px}.vid video{display:block;width:100%;height:auto;max-height:80vh;background:#000}.vid figcaption{margin-top:10px}
+.gal.u{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px 24px;align-items:start;padding:28px 0 8px}.gal.u figure{min-width:0;flex:none}.gal.u img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:rgba(127,127,127,.09)}.glab{margin-top:56px}
+.cvl{color:inherit;text-decoration:none}.cvl:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 .act{margin-top:72px;padding-top:40px;border-top:1px solid var(--line)}
 .act h2{font-size:clamp(26px,4.2vw,42px);line-height:1.25;font-weight:500;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
 .act .as{font-size:13px;color:var(--mute);margin-bottom:26px}
@@ -218,28 +221,18 @@ footer.bot{font-size:14px}
    "v": "",
    "meta": [],
    "desc": [
-    "2026년, 유전과 유대의 악몽이 담긴 [숨무더기], 격리 시설 내 폭력성을 다룬 [안개의 유적] 두 편의 단편소설을 작성했다. 집필하는 동시에 회화를 작업했으며, 특히 [안개의 유적]과 관련된 작품은 구조적 폭력을 자연에 빗대어 표현했다. 김이태에게 이야기 집필은 창작의 필수조건으로 자리잡아, 추상회화 작업의 다양성을 보완하고 있다."
+    "2026년, 격리 시설 내 폭력성을 다룬 단편소설 [안개의 유적]을 작성했다. 집필하는 동시에 회화를 작업했으며, 특히 [안개의 유적]과 관련된 작품은 구조적 폭력을 자연에 빗대어 표현했다. 김이태에게 이야기 집필은 창작의 필수조건으로 자리잡아, 추상회화 작업의 다양성을 보완하고 있다."
    ],
    "extra": [
     {
      "h": "안개의 유적 중",
      "q": true,
      "p": [
-      "안개는 사람을 기다릴 수 있지만, 지나간 문장을 기다릴 수 없었다. 그런데 정말 사람은 기다릴 수 있을까. 문장이 안개를 지나가 다시 안개에 다다를 때까지, 안개는 가둬진 것처럼 갑갑했기 때문이다.",
-      "날을 세지 않기로 했다. 무인도에 갇힌 게 아니라 날을 세는 것은 의미가 없다. 구조는 바랄 수 없고 탈출할 계획도 세우지 못한다. 이곳의 어디든 집사가 있어 내가 하는 모든 일을 의사가 알고 있다."
-     ],
-     "imgs": []
-    },
-    {
-     "h": "숨무더기 중",
-     "q": true,
-     "p": [
-      "얼마든지 떠돌아다닐 수 있다고 했다.",
-      "울고 있어도 조심히 다가와 귓가에 머무르다 갔다.",
-      "사랑했다고 말할 수 있는 몇 명의 사람들은",
-      "내 무관심에도 멈추지 않고 모두 이미 아늑한 이불 아래 묻혔다.",
-      "나만 이 부득이한 상태에 머물러, 여전히 어려운 호흡을 이어가고 있다.",
-      "마지막 다른 명의 베고니아를 거두고, 그 때 진이 준비했던 매일 같이 아늑한 잠자리, 그 이불 아래, 마지막 내 숨까지 꿰매 무더기로 베고니아를 끌고 간다."
+      "가까운 과거에서 흐릿한 폭죽이라도 터진 듯 귀가 먹먹하다. 야경의 목소리가 들리지 않는다",
+      "안개는 글을 쓰는 취미가 있었다. 일기는 아니다. 혼자 책상에 앉아 자신도 읽기 힘든 문장을 툭툭 종이에 놓았다. 한번 쓴 글을 수정하지 않았다. 안개에게 반복은 기다림과 같았다. 안개는 사람을 기다릴 수 있지만, 지나간 문장을 기다릴 수 없었다. 그런데 정말 사람은 기다릴 수 있을까. 문장이 안개를 지나가 다시 안개에 다다를 때까지, 안개는 가둬진 것처럼 갑갑했기 때문이다. 저 먼 섬에서 여러 날 동안 갇혀 있었기 때문이다. “노래하면 좋지” 안개의 옆에 누운 이가 말했다. 그는 노래하는 취미가 있었다. 안개도 작가는 되고 싶지 않았다. 마을이 있고, 외지인은 넘지 못할 산으로 둘러싸인 ㄷ자 시설에 안개가 아파한다. “정안개, 나와.” 남루한 의사가 부른다.",
+      "2012년 11월 야경이 집에 찾아갔지만, 안개는 이미 사라졌다.",
+      "검정색 후드로 작은 얼굴의 반을 가린 야경이 걸어 들어왔다. 안개가 고개를 들고 일어나 야경을 안았다. 낯설다. 마치 야경이 먼 곳에 다녀온 것처럼, 안개는 더디게 웃으며 반겼다. 야경은 들어오기 전에 이미 담배를 태웠지만, 안개가 오랜만에 담배 피자고 해서 묵묵히 따라 나갔다. 적당히 구석진 곳에서 피우고 들어와 앉았다. 2012년 그들의 아지트, 한국 노래는 전혀 나오지 않는 프랜차이즈 카페의 흡연석, 4년 만에 앉아 있다. 안개는 보조개가 있어 웃을 때 인상적이고, 눈도 반달 모양, 입이 크고, 여전히 큰 소리로 웃었다. 야경이 우려했던 일은 벌어지지 않았다. 야경은 안개가 4년 전과 다른 사람으로 나타나면 어쩌나 싶었다, 자신만 이곳에 남겨진 게 아닐까 싶었다. 안심했다. 그러나 안개는 야경을 마주할 때 종종 기다리는 데 지친 듯한 잔상을 남겼다. 야경은 앞니로 입술을 잘근 깨문다. 안개의 여러 질문에 단답만 반복하고, 여러 이야기를 듣다가 야경이 화장실에 간다며 일어나 나간다. 야경의 신발이 바닥에서 무겁게 떨어지는 것을 안개가 보고 있다. 따듯한 아메리카노가 담긴 머그컵 겉면을 천천히 잡았다. 안개는 데였다. 안타깝게도 야경은 안개보다 흔했다. 안개는 섬에 갇혔을 때도 야경을 봤다. 기다리는 데 지칠 수밖에 없다. 야경의 조용한 성격은 더 이상 배려가 아니었다.",
+      "날을 세지 않기로 했다. 무인도에 갇힌 게 아니라 날을 세는 것은 의미가 없다. 구조는 바랄 수 없고 탈출할 계획도 세우지 못한다. 이곳의 어디든 집사가 있어 내가 하는 모든 일을 의사가 알고 있다. 이곳에서 무력하게 있지 않았음에도 이제 스스로 무력한 존재라고 자신을 짓이겼다. 어느 날 배식을 담당하는 대머리 김 집사가 내게만 밥을 주지 않았을 때 울었다. 머리카락을 쥐어뜯으며 몸을 웅크리고, 머리를 벽에 찧으며 배를 움켜쥐고서 울었다. 어느 날 쥐어뜯을 머리가 남지 않았지만, 그래도 두 다리는 남아 있으니, 산이 터질 듯 흙과 나무를 밟아 고개를 넘어갔다. 왜 집집마다 구해달라 했는지, 그렇게 우악스럽게 굴었으니, 집집마다 대머리 김 집사, 왕발 신 집사, 코쟁이 박 집사, 몽둥이 정 집사가 모두 나와서 내 뒤를 쫓을 수밖에 없지 않겠나. 집사의 마을을 통과해 지랄같이 뛰어 바다를 덮은 남색 물결에 몸을 던졌으나, 어깨가 넓은 몽둥이 정 집사가 수영을 잘해서 나를 살려놓은 것을 내가 어떻게 하겠나. 그러니 날을 세지 않기로 했다. 왕발 신 집사의 교육 시간에 졸아서는 안 된다. 구멍 뚫린 양말 사이로 발톱이 길다. 우리는 집을 짓고 열매를 수확하는 기술을 배웠다. 가장 어려운 건 푸르스름한 햇빛이 작은 창문을 통해 스며들어도 박스 접기가 끝나지 않아, 신 집사가 그렇게 큰 발로 우리를 밟았기 때문에, 여기저기 멍이 들어 아프니 일을 제대로 할 수 없는 것이었다. 아프면 일을 할 수 없는데, 어떻게 일을 하고 있는지 알 수 없었다."
      ],
      "imgs": []
     }
@@ -271,8 +264,7 @@ footer.bot{font-size:14px}
     }
    ],
    "texts": [
-    "ms_fog",
-    "ms_sum"
+    "ms_fog"
    ],
    "cat": "",
    "role": "글 · 회화"
@@ -490,19 +482,19 @@ footer.bot{font-size:14px}
    "imgs": [
     {
      "image": "/i/pf23-r1.jpg",
-     "c": "스틸샷 — 〈Burn, Pick Up Prologue〉, 2023"
+     "c": "전시전경 — 〈Burn, Pick Up Prologue〉, 2023"
     },
     {
      "image": "/i/pf23-r2.jpg",
-     "c": "스틸샷 — 〈Burn, Pick Up Prologue〉, 2023"
+     "c": "전시전경 — 〈Burn, Pick Up Prologue〉, 2023"
     },
     {
      "image": "/i/pf23-r3.jpg",
-     "c": "스틸샷 — 〈Burn, Pick Up Prologue〉, 2023"
+     "c": "전시전경 — 〈Burn, Pick Up Prologue〉, 2023"
     },
     {
      "image": "/i/pf23-r4.jpg",
-     "c": "스틸샷 — 〈Burn, Pick Up Prologue〉, 2023"
+     "c": "전시전경 — 〈Burn, Pick Up Prologue〉, 2023"
     },
     {
      "image": "/i/dr-1.jpg",
@@ -551,6 +543,10 @@ footer.bot{font-size:14px}
      "value": "승비"
     },
     {
+     "label": "협력",
+     "value": "김지윤"
+    },
+    {
      "label": "지원",
      "value": "2023 〈사이〉 선정작 · 은평문화재단"
     }
@@ -560,7 +556,16 @@ footer.bot{font-size:14px}
     "전시 〈밤이 쏘다니는 자리〉에서 선보이는 평면은 ‘던진글’의 효율적이지 못한 글쓰기, 발표될 일 없는 투고 행위와 관련이 깊다. 2021년부터 시작한 [밤기차] 프로젝트는 이질적인 캐릭터들의 독백이 담긴 27편의 글 〈밤기차〉에서 판타지 이야기로 재구성한 〈Burn Pick Up〉까지 이어진다. [밤기차] 프로젝트에서 지속적으로 등장하는 ‘던진글’은 누구도 알아볼 수 없고, 읽어볼 생각이 들지 않는 방식으로, 본인의 크거나 작은 언어를 기록하고 있다. ‘던진글’이 언어를 구사하는 방식, 경험을 종이에 적어내는 방법은 그의 언어가 타 종과 다르기에, 읽어내는데 또 다른 이해를 필요로 한다. 현악기의 조율을 맞춰야 할 때, 조율을 맞추는 행동이 숨기지 않아도 되는 것처럼, ‘던진글’이 자신의 언어를 숨겨야 할 필요는 없어서 여전히 이야기 속에서 그의 방식으로 쓴다.",
     "2021년 〈밤기차〉를 작성할 때부터 2023년 〈Burn, Pick Up〉 EP.1을 작성할 때까지 동시에 바르고, 쓸어내며, 그어낸 평면을 전시한다. 더불어 ‘던진글’의 〈밤을 쏘다니는 자리〉 원고를 함께 공개한다."
    ],
-   "extra": [],
+   "extra": [
+    {
+     "h": "〈밤이 쏘다니는 자리〉, 던진글 — 〈Burn, Pick Up〉 S1 중",
+     "q": true,
+     "p": [
+      "‘폭폭 포옹 포옥’ 성난 것 같다가도, 조금 말랑한 소리, 소복소복 분홍빛 눈 더미에 발자국을 남기는 ‘밤기차’. ‘밤기차’의 주변은 늘 어둠이 흐르고, 깜깜한 오렌지빛을 띤 별이 창가에서 반짝입니다. 그러니 오늘 ‘밤기차’는 분홍, 하양, 어두운 분홍, 깜깜한 오렌지에 도착했다고 상상하면 좋을 것 같네요. ‘밤기차’의",
+      "‘곰’은 낮은 구름에 끼어있는 몽둥이를 보았습니다. ‘곰’은 분홍빛 눈 더미를 파헤쳐, ‘굼’들의 시신을 찾았습니다. 붉은 흙에서 시신을 걷어 올렸어요. 붉은 흙에서 자라지 못한 씨앗과 건축물의 흔적을 응시합니다."
+     ]
+    }
+   ],
    "imgs": [
     {
      "image": "/i/n23-v1.jpg",
@@ -612,7 +617,8 @@ footer.bot{font-size:14px}
     }
    ],
    "texts": [
-    "n23t"
+    "n23t",
+    "ms_bp"
    ],
    "cat": ""
   },
@@ -700,7 +706,12 @@ footer.bot{font-size:14px}
     "nbk"
    ],
    "cat": "",
-   "role": "풀패키지 · 회화 · 글"
+   "role": "풀패키지 · 회화 · 글",
+   "video": {
+    "src": "/i/t22-move.mp4",
+    "poster": "/i/t22-move.jpg",
+    "c": "전시 영상 — 〈밤기차를 탄 투어리스트를 위해(움직임)〉, 회전하는 회화와 영상, 2022"
+   }
   },
   {
    "id": "e20",
@@ -725,10 +736,6 @@ footer.bot{font-size:14px}
     {
      "label": "전시 협력",
      "value": "김은지, 임창곤"
-    },
-    {
-     "label": "그래픽",
-     "value": "박수지 스튜디오"
     }
    ],
    "desc": [],
@@ -1118,27 +1125,19 @@ footer.bot{font-size:14px}
    "imgs": [
     {
      "image": "/i/mnm-15.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020 · 김이태 작품"
     },
     {
      "image": "/i/mnm-16.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020 · 김이태 〈격조하다〉"
     },
     {
      "image": "/i/mnm-17.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020 · 김이태 작품"
     },
     {
      "image": "/i/mnm-22.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
-    },
-    {
-     "image": "/i/pf23-b1.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
-    },
-    {
-     "image": "/i/pf23-b2.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법〉 화이트노이즈, 2020 · 김이태 작품"
     }
    ],
    "texts": [],
@@ -1217,27 +1216,15 @@ footer.bot{font-size:14px}
    "imgs": [
     {
      "image": "/i/mnm-8.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020 · 김이태 〈milim〉"
     },
     {
      "image": "/i/pf23-a1.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020 · 김이태 〈milim〉 외"
     },
     {
      "image": "/i/pf23-a2.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
-    },
-    {
-     "image": "/i/pf23-a3.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
-    },
-    {
-     "image": "/i/pf23-a4.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
-    },
-    {
-     "image": "/i/pf23-a5.jpg",
-     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020"
+     "c": "〈지나간 글들을 모두 보는 방법 1/3〉 오시선, 2020 · 김이태 〈milim〉"
     }
    ],
    "texts": [],
@@ -1273,8 +1260,8 @@ footer.bot{font-size:14px}
      "value": "김다혜, 김이태, 문조, 박미아"
     },
     {
-     "label": "디자인",
-     "value": "박미아"
+     "label": "그래픽디자인",
+     "value": "김이태, 무병장수"
     }
    ],
    "links": [
@@ -1297,13 +1284,13 @@ footer.bot{font-size:14px}
    "imgs": [
     {
      "image": "/i/pf20-u1.jpg",
-     "c": "초대 티켓 (디자인 박미아)"
+     "c": "초대 티켓 (그래픽디자인 김이태, 무병장수)"
     }
    ],
    "texts": [],
    "poster": {
     "image": "/i/mnm-poster-tusi19.jpg",
-    "c": "초대 포스터 (디자인 박미아)"
+    "c": "초대 포스터 (그래픽디자인 김이태, 무병장수)"
    },
    "role": "공동창작 (MNM × 무병장수)"
   },
@@ -1338,7 +1325,7 @@ footer.bot{font-size:14px}
     },
     {
      "label": "디자인",
-     "value": "박미아"
+     "value": "문조"
     },
     {
      "label": "지원",
@@ -1414,32 +1401,12 @@ footer.bot{font-size:14px}
      "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 회화"
     },
     {
-     "image": "/i/pf23-s1.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 가짜 탑승권 확인"
-    },
-    {
-     "image": "/i/pf23-s2.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 이동 중 프로그램"
-    },
-    {
      "image": "/i/pf23-s3.jpg",
      "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 이동 중 프로그램"
     },
     {
-     "image": "/i/pf23-s4.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 야외 대화"
-    },
-    {
      "image": "/i/pf23-s5.jpg",
      "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 김구림 〈현상에서 흔적으로〉 재현 드로잉을 태우는 퍼포먼스"
-    },
-    {
-     "image": "/i/pf23-s6.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 이동 중 프로그램"
-    },
-    {
-     "image": "/i/pf20-s7.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 가짜 탑승권(Boarding Pass)"
     },
     {
      "image": "/i/pf20-s8.jpg",
@@ -1448,14 +1415,6 @@ footer.bot{font-size:14px}
     {
      "image": "/i/pf20-s9.jpg",
      "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 이동 중 프로그램"
-    },
-    {
-     "image": "/i/pf20-s10.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 버스 안 프로그램"
-    },
-    {
-     "image": "/i/pf20-s11.jpg",
-     "c": "〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 2018 · 여행 — 대부도"
     },
     {
      "image": "/i/pf23-s12.jpg",
@@ -1477,7 +1436,7 @@ footer.bot{font-size:14px}
    "texts": [],
    "poster": {
     "image": "/i/mnm-poster-sun18.jpg",
-    "c": "전시 포스터 (디자인 박미아)"
+    "c": "전시 포스터 (디자인 문조)"
    },
    "role": "참여 · 전시 (MNM)"
   },
@@ -1508,7 +1467,7 @@ footer.bot{font-size:14px}
     },
     {
      "label": "디자인",
-     "value": "박미아"
+     "value": "김이태"
     }
    ],
    "links": [
@@ -1569,10 +1528,6 @@ footer.bot{font-size:14px}
     {
      "image": "/i/pf20-l2.jpg",
      "c": "〈느슨한 빛은 그들을 밝히고자 하는 의지가 없다〉 포럼 · 부속 프로그램"
-    },
-    {
-     "image": "/i/pf20-l3.jpg",
-     "c": "〈느슨한 빛은 그들을 밝히고자 하는 의지가 없다〉 포럼 · 대화"
     }
    ],
    "texts": []
@@ -2210,7 +2165,7 @@ footer.bot{font-size:14px}
    "kind": "이야기",
    "t": "밤기차",
    "a": "김이태",
-   "y": "2023",
+   "y": "2022",
    "rel": "t22",
    "src": "옴니버스형 단편 · 27편",
    "tw": "죽음에 대한 묘사, 고통스러운 심리 상태의 표현",
@@ -2850,7 +2805,7 @@ footer.bot{font-size:14px}
    "kind": "이야기",
    "t": "태울 수 있다면 태워서 떠나고 싶습니다 (Burn, Pick Up) S1",
    "a": "작가 김이태 · 편집 승비",
-   "y": "2024",
+   "y": "2023",
    "rel": "",
    "b": [
     {
@@ -3742,8 +3697,7 @@ footer.bot{font-size:14px}
   ],
   "note_src": "〈Everyday Tomorrow〉 작가노트, 2020",
   "bio": [
-   "김이태(Kim E Tae, b. 1994)는 회화를 중심에 두고 글쓰기, 영상, 전시, 포럼 등 여러 형식으로 작업한다. 회화는 형상을 또렷이 지시하기보다 풍경과 장면의 결을 겹쳐 쌓는 쪽에 가깝고, 소설은 그림과 나란히 작업의 또 다른 중심에 있다. 보호라는 이름으로 가려지거나 밖으로 밀려난 존재, 말로 옮기기 어려운 경험에 관심을 두며, 정신질환·정신장애를 겪은 경험에서 출발해 이를 구조와 공간의 문제로 넓혀 왔다.",
-   "CUH(Chemical Underclock Humans)로 활동하며 2024년 〈스팟라이트, 평평한 무덤들에게〉를 선보였고, 콜렉티브 Member Not Members(MNM)로도 활동했다."
+   "김이태(Kim E Tae, b. 1994)는 회화를 중심으로 글쓰기, 영상, 전시 등 여러 형식으로 작업한다. 보호라는 이름으로 가려지거나 밖으로 밀려난 존재, 말로 옮기기 어려운 경험에 관심을 둔다."
   ]
  },
  "cv": [
@@ -3832,122 +3786,122 @@ footer.bot{font-size:14px}
   {
    "f": "p26-1",
    "r": 0.678,
-   "c": "마을의 춤, 35 × 24 cm, 캔버스에 아크릴, 2026",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "마을의 춤, 35 × 24 cm, 캔버스에 아크릴, 2026, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "p26-2",
    "r": 0.682,
-   "c": "방울 방울 뭉치며 날아가는 하얀 모래바람, 40 × 29.5 cm, 캔버스에 아크릴, 2026",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "방울 방울 뭉치며 날아가는 하얀 모래바람, 40 × 29.5 cm, 캔버스에 아크릴, 2026, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0044",
    "r": 1.345,
-   "c": "마을이 둘러싸는 '떠나'의 구덩이, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "마을이 둘러싸는 '떠나'의 구덩이, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0048",
    "r": 1.309,
-   "c": "비가 내리고 태양이 떠나, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "비가 내리고 태양이 떠나, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0053",
    "r": 1.297,
-   "c": "서서히 먹구름에 감싸진 기차가 되어간다, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "서서히 먹구름에 감싸진 기차가 되어간다, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0041",
    "r": 1.375,
-   "c": "'떠나'는 지도를 살려낼 수 있는 존재를 알고있다, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "'떠나'는 지도를 살려낼 수 있는 존재를 알고있다, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0045",
    "r": 1.349,
-   "c": "‘굼’은 ’그물‘에 아직 살아있다. 살아있을 것이다., 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "‘굼’은 ’그물‘에 아직 살아있다. 살아있을 것이다., 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0043",
    "r": 1.325,
-   "c": "거봐, 구덩이들은 파도에 모두 휩쓸리거라 했잖아, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "거봐, 구덩이들은 파도에 모두 휩쓸리거라 했잖아, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0042",
    "r": 1.336,
-   "c": "'떠나'는 바닷가에서 오래 기다렸다, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "'떠나'는 바닷가에서 오래 기다렸다, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0049",
    "r": 1.299,
-   "c": "함께 떨어지겠지, 30 × 40 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S2(떠나야)"
+   "c": "함께 떨어지겠지, 30 × 40 cm, 캔버스에 아크릴, 2025, S2",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0058",
    "r": 1.606,
-   "c": "거울 안과 밖을 건너다니며, 33 × 53 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "거울 안과 밖을 건너다니며, 33 × 53 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0061",
    "r": 1.527,
-   "c": "date for survive, 27 × 41 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "date for survive, 27 × 41 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0060",
    "r": 1.619,
-   "c": "'기존'의 유산, 33 × 53 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "'기존'의 유산, 33 × 53 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0054",
    "r": 1.536,
-   "c": "높게 솟아도, 평평해지는, 24 × 35 cm, 캔버스에 아크릴, 2025, 개인소장",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "높게 솟아도, 평평해지는, 24 × 35 cm, 캔버스에 아크릴, 2025, 개인소장, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0047",
    "r": 0.686,
-   "c": "잠깐 쉰다, 22 × 16 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "잠깐 쉰다, 22 × 16 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0057",
    "r": 1.473,
-   "c": "파묻힌 구름, 24 × 35 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "파묻힌 구름, 24 × 35 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0056",
    "r": 1.473,
-   "c": "별이 흐르고 어두움이 던져지는 자리, 24 × 35 cm, 캔버스에 아크릴, 2025, 개인소장",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "별이 흐르고 어두움이 던져지는 자리, 24 × 35 cm, 캔버스에 아크릴, 2025, 개인소장, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0059",
    "r": 0.655,
-   "c": "덤벙덤벙 따라갔던 기억에, 41 × 27 cm, 캔버스에 아크릴, 2025, 개인소장",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "덤벙덤벙 따라갔던 기억에, 41 × 27 cm, 캔버스에 아크릴, 2025, 개인소장, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0046",
    "r": 0.703,
-   "c": "그들이 떠내려 간다, 22 × 16 cm, 캔버스에 아크릴, 2025",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "그들이 떠내려 간다, 22 × 16 cm, 캔버스에 아크릴, 2025, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "og-0029",
    "r": 1.498,
-   "c": "영화의 한 장면이 되는일, 27 × 41 cm, 캔버스에 아크릴, 2020",
-   "s": "Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)"
+   "c": "영화의 한 장면이 되는일, 27 × 41 cm, 캔버스에 아크릴, 2020, S1",
+   "s": "Burn, Pick Up"
   },
   {
    "f": "p26-3",
@@ -4151,19 +4105,19 @@ footer.bot{font-size:14px}
    "f": "e20-7",
    "r": 0.774,
    "c": "이야기를 늘어트리니 보살피듯 때린다, 31.8 × 40.9 cm, 캔버스에 아크릴, 2020",
-   "s": "작은 언어 가득찬 언어(Small Language Full Language)"
+   "s": "매일 내일(Everyday Tomorrow)"
   },
   {
    "f": "e20-8",
    "r": 0.659,
    "c": "우리는 두명이 데려가거든, 27.3 × 40.9 cm, 캔버스에 아크릴, 2020",
-   "s": "작은 언어 가득찬 언어(Small Language Full Language)"
+   "s": "매일 내일(Everyday Tomorrow)"
   },
   {
    "f": "e20-9",
    "r": 0.777,
    "c": "무리하며 기념비를 세운다, 40.9 × 31.8 cm, 캔버스에 아크릴, 2020",
-   "s": "작은 언어 가득찬 언어(Small Language Full Language)"
+   "s": "매일 내일(Everyday Tomorrow)"
   },
   {
    "f": "p18-1",
@@ -4223,36 +4177,6 @@ footer.bot{font-size:14px}
    "f": "og-0030",
    "r": 0.725,
    "c": "염소의 마지막 사체, 33 × 24 cm, 캔버스에 아크릴, 2020",
-   "s": "기타(Other)"
-  },
-  {
-   "f": "pf20-p5",
-   "r": 0.794,
-   "c": "공동의 역사_콜렉티브 김이송, 캔버스에 아크릴, 2016 — 삼면화 중 1 (전체 218.1 × 90.9 cm)",
-   "s": "기타(Other)"
-  },
-  {
-   "f": "pf20-p6",
-   "r": 0.801,
-   "c": "공동의 역사_콜렉티브 김이송, 캔버스에 아크릴, 2016 — 삼면화 중 2 (전체 218.1 × 90.9 cm)",
-   "s": "기타(Other)"
-  },
-  {
-   "f": "pf20-p7",
-   "r": 0.796,
-   "c": "공동의 역사_콜렉티브 김이송, 캔버스에 아크릴, 2016 — 삼면화 중 3 (전체 218.1 × 90.9 cm)",
-   "s": "기타(Other)"
-  },
-  {
-   "f": "pf20-p8",
-   "r": 0.778,
-   "c": "우리의 거리에 대한 두가지 해석, 캔버스에 아크릴, 2016 — 이면화 중 1 (전체 145.4 × 90.9 cm)",
-   "s": "기타(Other)"
-  },
-  {
-   "f": "pf20-p9",
-   "r": 0.771,
-   "c": "우리의 거리에 대한 두가지 해석, 캔버스에 아크릴, 2016 — 이면화 중 2 (전체 145.4 × 90.9 cm)",
    "s": "기타(Other)"
   }
  ],
@@ -4789,7 +4713,7 @@ function rough(V,final){
   grp(1.6);mass(980,690,60,24,0);mass(420,430,50,26,-10);mass(1380,260,40,22,25);drip(980,710,120);drip(1010,712,70);drip(420,450,110);hatch(120,600,260,100,70,10)}
  if(cur)G.push(cur);
  var vb=innerWidth<700?'380 0 760 900':'0 0 1600 900';
- var cap=final?'<div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <a href="/projects/" class="txtv">텍스트로 보기</a></div>':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
+ var cap=final?'<div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button></div>':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
  app.innerHTML='<div class="intro" aria-hidden="true"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" focusable="false"><g class="ln">'+G.map(function(g){return g+'</g>'}).join('')+'</g></svg></div>'+cap+'<h1 class="sr">kimetae 김이태</h1>';
  if(final){var bt=document.getElementById('snd');if(bt)bt.addEventListener('click',function(){rough(V,true);scratch(T)});
   try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){var c0=new AC();if(c0.state==='running'){window._ac=c0;scratch(T)}else{c0.close&&c0.close()}}}catch(e){}}
@@ -4851,7 +4775,7 @@ function draw(sound){
  svg+='</g><g class="ln">';
  DR.lines.forEach(function(o,i){var p=o.p,d='M'+p[0]+' '+p[1];for(var k=2;k<p.length;k+=2)d+='L'+p[k]+' '+p[k+1];svg+='<path id="dl'+i+'" d="'+d+'" stroke-width="'+o.w+'"/>'});
  svg+='</g></svg>';
- app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <button type="button" id="vc"></button> <a href="/projects/" class="txtv">텍스트로 보기</a></div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
+ app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <button type="button" id="vc"></button></div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
  /* timeline */
  var lines=DR.lines,fills=DR.fills,LT=[],FT=[],t=0.3,SP=4200;
  lines.forEach(function(o){var du=Math.max(.1,o.l/SP);LT.push([t,du]);t+=du+.006});
@@ -4954,6 +4878,7 @@ function project(id){
  if(p.poster)h+='<figure class="pbig"><img data-z="1" src="'+e(im(p.poster.f))+'" alt="'+e(p.poster.c)+'">'+(p.poster.c?'<figcaption class="cap">'+e(p.poster.c)+'</figcaption>':'')+'</figure>';
  var hi=p.imgs[0];
  if(hi)h+='<figure class="hero"><img'+(/logo/.test(hi.f)?' class="logo"':'')+' src="'+im(hi.f)+'" alt="'+e(p.t+' — '+hi.c)+'" '+(hi.r?'width="1000" height="'+Math.round(1000/hi.r)+'"':'')+'><figcaption class="cap">'+e(hi.c)+'</figcaption></figure>';
+ if(p.video)h+='<figure class="vid"><video controls muted loop playsinline preload="metadata" poster="'+e(psrc(p.video.poster))+'" src="'+e(psrc(p.video.src))+'" aria-label="'+e(p.video.c)+'"></video><figcaption class="cap">'+e(p.video.c)+'</figcaption></figure>';
  if(p.links&&p.links.length){
   h+='<div class="sec"><div class="lab">자료 · 링크</div><div class="bd"><ul class="lnk">'+p.links.map(function(l){var u=l.url||'',host=/youtu/.test(u)?'YouTube':/notion/.test(u)?'Notion':/drive\.google/.test(u)?'Google Drive':/^#/.test(u)?'이 사이트':(u.replace(/^https?:\/\//,'').split('/')[0]);return '<li><a href="'+e(u)+'"'+(/^#/.test(u)?'':' target="_blank" rel="noopener"')+'><span class="lt">'+e(l.label)+'</span><span class="ls">'+e(l.sub||'')+'</span><span class="lh">'+e(host)+(/^#/.test(u)?' →':' ↗')+'</span></a></li>'}).join('')+'</ul></div></div>'}
  if(p.desc&&p.desc.length){
@@ -4964,7 +4889,11 @@ function project(id){
   if(x.big){h+='<section class="act"><h2>'+e(x.h)+'</h2>'+(x.sub?'<div class="as">'+e(x.sub)+'</div>':'')+'<div class="prose">'+ps+'</div>'+gi+'</section>'}
   else h+='<div class="sec"><div class="lab">'+(x.url?'<a href="'+e(x.url)+'" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">'+e(x.h)+' ↗</a>':e(x.h))+'</div><div class="bd prose">'+ps+'</div></div>'+gi});
  var rest=p.imgs.slice(1);
- if(rest.length)h+='<div class="gal">'+rest.map(function(g){var c=!g.r?'m':(g.r>=1.3?'w':(g.r>=0.9?'m':'p'));return '<figure class="'+c+'"><img loading="lazy" src="'+im(g.f)+'" alt="'+e(g.c)+'" '+(g.r?'width="800" height="'+Math.round(800/g.r)+'"':'onload="fitc(this)"')+'><figcaption class="cap">'+e(g.c)+'</figcaption></figure>'}).join('')+'</div>';
+ var VW=/전시 ?전경|입구|기록 사진|포럼|여행|현장|스틸샷|컨셉|티켓|영상|포스터/;
+ var uf=function(g){return '<figure><img loading="lazy" src="'+im(g.f)+'" alt="'+e(g.c)+'" data-z="1"><figcaption class="cap">'+e(g.c)+'</figcaption></figure>'};
+ var vws=rest.filter(function(g){return VW.test(g.c)}),wks=rest.filter(function(g){return !VW.test(g.c)});
+ if(vws.length)h+=(wks.length?'<div class="lab glab">전시 전경 · 기록</div>':'')+'<div class="gal u">'+vws.map(uf).join('')+'</div>';
+ if(wks.length)h+=(vws.length?'<div class="lab glab">작품</div>':'')+'<div class="gal u">'+wks.map(uf).join('')+'</div>';
  var rt=relTexts(p);
  if(rt)h+='<div class="sec"><div class="lab">관련 글</div><div class="bd rel">'+rt+'</div></div>';
  var i=order.indexOf(id),pv=P[order[i-1]],nx=P[order[i+1]];
@@ -5025,9 +4954,9 @@ function painting(kind,arg){
  if(kind==='d'){
   var G=[],GM={};L.forEach(function(g){var k=g.group||'';if(!GM[k]){GM[k]={n:k,a:[]};G.push(GM[k])}GM[k].a.push(g)});
   var gi=typeof arg==='number'?arg:-1;
-  if(gi>=0&&G[gi]){book(tabs,G[gi]);return}
+  if(gi>=0&&G[gi]){var DG=G[gi];app.innerHTML=tabs+'<div class="yrs"><a href="#drawing">← Drawing</a><span>'+e(DG.n)+'</span></div><div class="pt dw" style="padding-top:24px">'+DG.a.map(function(g,k){var c=pcap(g);return '<figure><img '+(k<3?'fetchpriority="high"':'loading="lazy"')+' decoding="async" data-z="1" src="'+e(msrc2(g.image))+'" data-o="'+e(g.image)+'" onerror="if(this.dataset.o&&this.src.indexOf(this.dataset.o)<0){this.src=this.dataset.o}" alt="'+e(c||DG.n)+'">'+(c?'<figcaption class="cap">'+e(c)+'</figcaption>':'')+'</figure>'}).join('')+'</div>'+(/Night Call/.test(DG.n)?'<p class="bkm" style="margin:0">이 작품들은 제목이 있었으나 불의의 사고로 유실되었음.</p>':'')+'<div style="height:64px"></div>';window.scrollTo(0,0);return}
   app.innerHTML=tabs+'<div class="plist wl" aria-label="Drawing">'+G.map(function(s,i){return '<a class="row" href="#drawing-'+i+'"><span class="t">'+e(s.n)+(gtr(s.n)?' <i class="en">'+e(gtr(s.n))+'</i>':'')+' <i class="en">'+s.a.length+'</i></span></a>'}).join('')+'</div>';return}
- var SL=[{k:'Burn, Pick Up S2(떠나야)',h:'#t-ms_bp',l:'관련 글 보기 →'},{k:'Burn, Pick Up S1(태울 수 있다면 태워서 떠나고 싶습니다)',h:'#t-ms_bp',l:'관련 글 보기 →'},{k:'기타(Other)',h:'#p-pg20b'},{k:'안개의 유적',h:'#p-a26'},{k:'스팟라이트, 평평한 무덤들에게',h:'#p-s24'},{k:'밤이 쏘다니는 자리',h:'#p-n23'},{k:'매일 내일(Everyday Tomorrow)',h:'#p-e20'},{k:'작은 언어 가득찬 언어(Small Language Full Language)',h:'#p-sl19'},{k:'새로운 시계 좋은 시간(New Watch Good Time)',h:'#p-nw18'}];
+ var SL=[{k:'Burn, Pick Up',h:'#t-ms_bp',l:'관련 글 보기 →'},{k:'기타(Other)',h:'#p-pg20b'},{k:'안개의 유적',h:'#p-a26'},{k:'스팟라이트, 평평한 무덤들에게',h:'#p-s24'},{k:'밤이 쏘다니는 자리',h:'#p-n23'},{k:'매일 내일(Everyday Tomorrow)',h:'#p-e20'},{k:'새로운 시계 좋은 시간(New Watch Good Time)',h:'#p-nw18'}];
  var sk=function(g){return String(g.series||'').trim()||'기타'};
  var SS=[];L.forEach(function(g){var s=sk(g);if(SS.indexOf(s)<0)SS.push(s)});
  var si=(typeof arg==='string'&&/^s\d+$/.test(arg)&&SS[+arg.slice(1)]!==undefined)?+arg.slice(1):-1;
@@ -5043,7 +4972,7 @@ function writing(){
  var names={'이야기':'이야기','편지들':'편지들','비평':'비평','서문':'서문','글':'작가의 글'};
  var h='<div class="plist wl" aria-label="Writing">';
  ['이야기','편지들','비평','서문','글'].forEach(function(k){
-  var a=(k==='이야기'||k==='편지들')?g[k]:g[k].sort(function(x,y){return y[1].y-x[1].y});if(!a.length)return;
+  var a=g[k].slice().sort(function(x,y){return (+y[1].y||0)-(+x[1].y||0)});if(!a.length)return;
   h+='<h2 class="gh">'+names[k]+(k==='편지들'?' <button type="button" class="tw tl" title="이 편지들에 담긴 내용: 정신질환 경험, 일부 글에 죽음에 대한 짧은 언급" aria-label="읽기 전 안내: 정신질환 경험, 일부 글에 죽음에 대한 짧은 언급" onclick="var n=this.parentNode.nextSibling;n.hidden=!n.hidden">ℹ 읽기 전 안내</button>':'')+'</h2>'+(k==='편지들'?'<p class="twn" hidden>이 편지들에 담긴 내용: 정신질환 경험, 일부 글에 죽음에 대한 짧은 언급. 힘들어지면 멈추셔도 좋습니다. 자살예방 상담전화 109 (24시간)</p>':'')+a.map(function(x){var t=x[1];return '<a class="row" href="#t-'+x[0]+'"><span class="t">'+e(t.t)+(t.tw&&!t.tl?' <b class="tw" title="'+e(t.tw)+'">⚠ 읽기 전 주의</b>':'')+' <i class="en">'+e(t.a)+' · '+e(t.y)+'</i></span></a>'}).join('')});
  app.innerHTML=h+'</div>';
 }
@@ -5084,12 +5013,13 @@ function listenInit(t){
  window._lsStop=stop;
 }
 function statement(){cv();setTimeout(function(){var n=document.getElementById('note');if(n)n.scrollIntoView()},30)}
+function cvl(h){var L=D.projects.slice().sort(function(a,b){return b.t.length-a.t.length});for(var i=0;i<L.length;i++){var k='\u3008'+e(L[i].t.split(' : ')[0])+'\u3009';if(h.indexOf(k)>=0){return h.replace(k,'<a class="cvl" href="#p-'+L[i].id+'">'+k+'</a>')}}return h}
 function cv(){
  navHtml('cv');document.title='About — 김이태 Kim E Tae';
  var S=D.statement||{};
  app.innerHTML='<div style="padding-top:40px"></div>'+
   ((S.bio&&S.bio.length)?'<div class="st"><div class="lab" style="margin-bottom:22px">김이태 (b. 1994)</div>'+S.bio.map(function(x){return '<p>'+e(x).replace('〈스팟라이트, 평평한 무덤들에게〉','<a href="#p-s24" style="color:#1f9d55;text-decoration:none">〈스팟라이트, 평평한 무덤들에게〉</a>')+'</p>'}).join('')+'</div>':'')+
-  '<h2 class="sh">CV</h2><div class="cv">'+D.cv.map(function(s){return '<section><h2>'+e(s.h)+'</h2><ul>'+s.items.map(function(x){return '<li>'+lk(x).replace(/\s*(<a href)/,'<br>$1')+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'+
+  '<h2 class="sh">CV</h2><div class="cv">'+D.cv.map(function(s){return '<section><h2>'+e(s.h)+'</h2><ul>'+s.items.map(function(x){return '<li>'+cvl(lk(x).replace(/\s*(<a href)/,'<br>$1'))+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'+
   '<div class="st" id="note">'+
   '<h2>〈Everyday Tomorrow〉 작가노트, 2020</h2>'+(S.note||[]).map(function(b){return b.t==='p'?'<p>'+e(b.x)+'</p>':(b.t==='poem'?'<p>'+b.x.map(e).join('<br>')+'</p>':'')}).join('')+'</div>';
 }
@@ -5127,7 +5057,7 @@ window.addEventListener('hashchange',route);route();
 (function(){
  var RM={};D.projects.forEach(function(p){p.imgs.concat([].concat.apply([],(p.extra||[]).map(function(x){return x.imgs||[]}))).forEach(function(i){RM['/i/'+i.f+'.jpg']=i.r;RM[i.f]=i.r})});
  function jget(n){return fetch('content/'+n+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
- function normP(p){return {id:p.id,y:p.y||'',t:p.t||'',en:p.en||'',k:p.k||'',v:p.v||'',cat:p.cat||'',descq:p.descq||'',descfoot:p.descfoot||'',stmt:!!p.stmt,desc:p.desc||[],role:p.role||'',extra:(p.extra||[]).map(function(x){return {h:x.h||'',url:x.url||'',q:!!x.q,list:!!x.list,big:!!x.big,sub:x.sub||'',p:x.p||[],imgs:(x.imgs||[]).map(function(i){return {f:i.f||i.image,c:i.c||'',r:i.r||RM[i.f||i.image]||0}})}}),texts:p.texts||[],
+ function normP(p){return {id:p.id,y:p.y||'',t:p.t||'',en:p.en||'',k:p.k||'',v:p.v||'',cat:p.cat||'',descq:p.descq||'',descfoot:p.descfoot||'',stmt:!!p.stmt,desc:p.desc||[],role:p.role||'',extra:(p.extra||[]).map(function(x){return {h:x.h||'',url:x.url||'',q:!!x.q,list:!!x.list,big:!!x.big,sub:x.sub||'',p:x.p||[],imgs:(x.imgs||[]).map(function(i){return {f:i.f||i.image,c:i.c||'',r:i.r||RM[i.f||i.image]||0}})}}),texts:p.texts||[],video:p.video?{src:p.video.src,poster:p.video.poster||'',c:p.video.c||''}:null,
   meta:(p.meta||[]).map(function(m){return [m.label||'',m.value||'']}),
   poster:p.poster?{f:p.poster.f||p.poster.image,c:p.poster.c||''}:null,
   links:(p.links||[]).map(function(l){return {label:l.label||'',sub:l.sub||'',url:l.url||''}}),
