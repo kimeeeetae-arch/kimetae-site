@@ -86,12 +86,14 @@ function proj(p){
  if(!poster&&G.poster.length)poster=G.poster.shift();else G.poster.forEach(function(g){G.doc.push(g)});
  var hero=poster;if(!hero&&S4.indexOf(p.id)<0){hero=G.view.shift()||G.work.shift()||null}
  var h='<section class="prj"><div class="open"><div class="ot"><p class="m">'+esc(p.y)+(p.k?' · '+esc(p.k):'')+'</p><h3>'+esc(p.t)+'</h3>'+(p.en?'<p class="en">'+esc(p.en)+'</p>':'');
- var meta=[];if(p.v)meta.push(['장소',p.v]);if(p.role)meta.push(['역할',p.role]);(p.meta||[]).forEach(function(m){meta.push([m.label||'',m.value])});
+ var meta=[];if(p.v)meta.push(['장소',p.v]);if(p.role&&!(p.meta||[]).some(function(m){return m.value===p.role}))meta.push(['역할',p.role]);(p.meta||[]).forEach(function(m){meta.push([m.label||'',m.value])});
  if(meta.length)h+='<dl>'+meta.map(function(m){return '<dt>'+esc(m[0])+'</dt><dd>'+esc(m[1])+'</dd>'}).join('')+'</dl>';
  h+=ps(p.desc);
  var pgs=[],inter=[];
  (p.extra||[]).forEach(function(x){var pp=x.p||[];
   if(x.imgs&&x.imgs.length){pgs.push('<div class="pg split"><div class="lab">'+esc(x.h||'')+'</div><div class="sp">'+textPage(x.h,x.list?[pp.join(' · ')]:pp)+'<div class="spi">'+x.imgs.map(function(g){return img(g.image,'',true)}).join('')+'</div></div></div>')}
+  else if(x.pp&&x.pp.length)h+='<div class="tx"><h5>'+esc(x.h)+'</h5>'+x.pp.map(function(r){return '<p>'+esc(r.n)+' — '+esc(r.r)+'<br><span class="m">'+esc(r.c)+'</span></p>'}).join('')+'</div>';
+  else if(x.tl&&x.tl.length)h+='<div class="tx"><h5>'+esc(x.h)+'</h5>'+x.tl.map(function(r){return '<p>'+esc(r.y)+' · <a href="'+esc(link(r.u))+'">'+esc(r.t)+'</a><br><span class="m">'+esc(r.s)+'</span></p>'}).join('')+'</div>';
   else if(x.q&&G.work.length)inter.push(x);
   else h+=textPage(x.h,x.list?[pp.join(' · ')]:pp,x.q)});
  var L=(p.links||[]).concat((p.texts||[]).map(function(id){var t=(D.writing.items||[]).filter(function(x){return x.id===id})[0];return t?{label:t.t,sub:t.a,url:'#t-'+id}:null}).filter(Boolean));
@@ -107,10 +109,10 @@ function proj(p){
  h+=pgs.join('');
  return h+'</section>'}
 function build(){var P=D.projects.items,S=D.statement,C=D.contact,doc=[],per=P.filter(function(p){return p.cat!=='collective'}),col=P.filter(function(p){return p.cat==='collective'});
- doc.push('<section class="cover"><div><p class="m">Portfolio</p><h1>kimetae</h1><p style="font-size:15pt;font-weight:300;margin-top:2mm">김이태 <span class="m">Kim E Tae, b. 1994</span></p></div><div class="bio">'+ps(S.bio)+'</div><div class="ct">'+esc(C.email)+'<br>Instagram '+esc(C.ig)+'<br><a href="'+SITE+'">'+SITE+'</a><br><span class="m">모든 작업의 전문·영상·텍스트 링크는 아래 각 프로젝트 페이지에 있습니다.</span></div></section>');
+ doc.push('<section class="cover"><div><p class="m">Portfolio</p><h1>김이태</h1><p class="m" style="margin-top:2mm">Kim E Tae, b. 1994</p></div><div class="bio">'+ps(S.bio)+'</div><div class="ct">'+esc(C.email)+'<br>Instagram '+esc(C.ig)+'<br><a href="'+SITE+'">'+SITE+'</a><br><span class="m">모든 작업의 전문·영상·텍스트 링크는 아래 각 프로젝트 페이지에 있습니다.</span></div></section>');
  var t='<section><h2>목차</h2><table class="toc">';t+='<tr><td colspan=3><h4>프로젝트</h4></td></tr>';
  per.forEach(function(p){t+='<tr><td>'+esc(p.y)+'</td><td><a href="'+SITE+'#p-'+p.id+'">'+esc(p.t)+'</a> <span class="m">'+esc(p.en||'')+'</span></td><td>'+esc(p.k||'')+'</td></tr>'});
- t+='<tr class="oColl"><td colspan=3><h4>Collective · Member Not Members (MNM)</h4></td></tr>';col.forEach(function(p){t+='<tr class="oColl"><td>'+esc(p.y)+'</td><td><a href="'+SITE+'#p-'+p.id+'">'+esc(p.t)+'</a></td><td>'+esc(p.k||'')+'</td></tr>'});
+ t+='<tr class="oColl"><td colspan=3><h4>Collective · Member Not Members (MNM), CUH</h4></td></tr>';col.forEach(function(p){t+='<tr class="oColl"><td>'+esc(p.y)+'</td><td><a href="'+SITE+'#p-'+p.id+'">'+esc(p.t)+'</a></td><td>'+esc(p.k||'')+'</td></tr>'});
  t+='<tr><td colspan=3><h4>그 외</h4></td></tr><tr><td></td><td><a href="'+SITE+'#painting">Painting 전체</a></td><td></td></tr><tr><td></td><td><a href="'+SITE+'#drawing">Drawing</a></td><td></td></tr><tr><td></td><td><a href="'+SITE+'#writing">Writing — 비평·서문·이야기·편지</a></td><td></td></tr><tr><td></td><td><a href="'+SITE+'#cv">CV</a></td><td></td></tr></table></section>';doc.push(t);
  if(S.note&&S.note.length)doc.push('<section><h2>작가노트</h2>'+S.note.map(function(b){return b.t==='p'?'<p>'+esc(b.x)+'</p>':'<p><b>'+esc(b.x)+'</b></p>'}).join('')+'</section>');
  per.forEach(function(p){doc.push(proj(p))});
