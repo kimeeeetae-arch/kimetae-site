@@ -49,6 +49,7 @@ figcaption{font-size:8pt;color:var(--mute);line-height:1.5;margin-top:1mm}
 .pg .row2 figure img{max-width:128mm}
 .pg figcaption{text-align:center;max-width:200mm}
 .pg.split .sp{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:12mm;align-items:center}
+.sheet4{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4mm 6mm}.sheet4 figure{min-height:0;min-width:0;justify-content:center;max-height:none;height:100%}.sheet4 figure img{max-height:78mm!important;max-width:100%!important;width:auto!important;height:auto!important}
 .sheet{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;align-content:center}.sheet figure img{width:100%!important;max-height:none!important}.spi{display:flex;flex-direction:column;gap:5mm;align-items:center}.spi figure img{max-height:150mm!important;width:auto!important}
 @media(max-width:700px){.open,.pg.split .sp{grid-template-columns:1fr}.pg{height:auto}}
 @media print{.open{gap:10mm}}
@@ -78,6 +79,7 @@ function ratio(g){return g._r||1}
 function ld(list){return Promise.all(list.map(function(g){return new Promise(function(r){var i=new Image();i.onload=function(){g._r=i.naturalWidth/i.naturalHeight;g._w=i.naturalWidth;r()};i.onerror=function(){r()};i.src=g.image.replace(/^\//,'')})}))}
 function bigPage(items,label){return '<div class="pg"><div class="lab">'+esc(label||'')+'</div><div class="row'+items.length+'">'+items.map(function(g){return img(g.image,g.c,true)}).join('')+'</div></div>'}
 function textPage(h,paras,quote){return '<div class="tx'+(quote?' q':'')+'">'+(h?'<h5>'+esc(h)+'</h5>':'')+paras.map(function(t){return '<p>'+esc(t)+'</p>'}).join('')+'</div>'}
+var S4=['nw18'];
 function proj(p){
  var imgs=(p.imgs||[]).slice(),poster=p.poster&&p.poster.image?{image:p.poster.image,c:p.poster.c||'포스터'}:null;
  var G={view:[],work:[],perf:[],doc:[],poster:[]};imgs.forEach(function(g){G[kind(g,p.id)].push(g)});
@@ -96,6 +98,7 @@ function proj(p){
  L.unshift({label:'프로젝트 페이지',url:'#p-'+p.id});
  h+='<div class="lks">'+L.map(function(l){return '<div><a href="'+esc(link(l.url))+'">'+esc(l.label)+'</a>'+(l.sub?' <i>'+esc(l.sub)+'</i>':'')+' <u>'+esc(link(l.url).replace(/^https?:\/\//,''))+'</u></div>'}).join('')+'</div></div>';
  h+='<div class="oh">'+(hero?img(hero.image,hero.c,true):'')+'</div></div>';
+ /* 해상도가 작은 사진 프로젝트: 한 화면에 4장씩 */ if(S4.indexOf(p.id)>=0){var RS=G.view.concat(G.work);G.view=[];G.work=[];var ch=[];for(var q=0;q<RS.length;q+=4)ch.push(RS.slice(q,q+4));if(ch.length>1&&ch[ch.length-1].length===1){var mv=ch[ch.length-2].pop();ch[ch.length-1].unshift(mv)}ch.forEach(function(c){h+='<div class="pg"><div class="lab">'+esc(LBL.view)+'</div><div class="sheet4">'+c.map(function(g){return img(g.image,g.c,true)}).join('')+'</div></div>'})}
  /* 전경: 한 장씩 */ G.view.forEach(function(g){h+=bigPage([g],LBL.view)});
  /* 이야기 + 그림 */ var W=G.work.slice(),SM=[];if(SM.length)W=W.filter(function(g){return SM.indexOf(g)<0});inter.forEach(function(x){var g=W.shift();if(!g)return;h+='<div class="pg split"><div class="lab">'+esc(x.h)+' · 작품</div><div class="sp">'+textPage(x.h,x.p||[],true)+'<div class="spi">'+img(g.image,g.c,true)+'</div></div></div>'});
  /* 작품: 세로 사진은 둘씩, 가로는 한 장씩 */ for(var i=0;i<W.length;i++){var g=W[i],n=W[i+1];if(n&&ratio(g)<1&&ratio(n)<1){h+=bigPage([g,n],LBL.work);i++}else h+=bigPage([g],LBL.work)}
