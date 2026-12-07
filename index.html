@@ -7,7 +7,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="google-site-verification" content="fdKRugVD6o6QT93-IfbzCxF9sdb9Dyfhzc9Q98sieJM" />
 <link rel="canonical" href="https://kimetae-site.kimeeeetae.workers.dev/">
-<meta property="og:type" content="website"><meta property="og:title" content="김이태 Kim E Tae — 시각예술가"><meta property="og:description" content="회화와 글, 영상, 공간으로 이야기를 만드는 시각예술가 김이태(Kim E Tae)의 프로젝트 아카이브."><meta property="og:url" content="https://kimetae-site.kimeeeetae.workers.dev/">
+<meta property="og:image" content="https://kimetae-site.kimeeeetae.workers.dev/i/s24-1.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:title" content="김이태 Kim E Tae — 시각예술가"><meta property="og:description" content="회화와 글, 영상, 공간으로 이야기를 만드는 시각예술가 김이태(Kim E Tae)의 프로젝트 아카이브."><meta property="og:url" content="https://kimetae-site.kimeeeetae.workers.dev/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"김이태","alternateName":["Kim E Tae","김이태 작가","김이태 다원예술가","kimetae"],"jobTitle":"다원예술가","sameAs":["https://www.instagram.com/kimetae_/","https://www.opengallery.co.kr/artist/A0930/"],"url":"https://kimetae-site.kimeeeetae.workers.dev/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500&family=Inter:wght@300;400;500&display=swap">
@@ -213,7 +213,8 @@ html{--z:1}.wrap{zoom:var(--z)}
 .a11y-read .wrap h1,.a11y-read .wrap h2,.a11y-read .wrap .brand{font-weight:500}
 .a11y-still *,.a11y-still *::before,.a11y-still *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .a11y-still .intro .ln path{stroke-dashoffset:0}.a11y-still .intro .ln path.blob,.a11y-still .intro .ln path.col{opacity:1}
-#a11yb{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:90;min-height:44px;padding:0 14px;background:var(--bg);color:var(--fg);border:1px solid var(--fg);font:inherit;font-size:14px;cursor:pointer}
+#kbar{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:90;display:flex;gap:6px}#kbar button,#enp button,#enp a.go{min-height:44px;padding:0 14px;background:var(--bg);color:var(--fg);border:1px solid var(--fg);font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center}#kbar button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#enp{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:20px}#enp .bx{background:var(--bg);color:var(--fg);max-width:440px;width:100%;padding:24px;border:1px solid var(--fg);font-size:15px;line-height:1.7}#enp h2{font-size:17px;margin:0 0 10px}#enp p{margin:0 0 10px}#enp .ac{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 #a11yp{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 54px);z-index:91;width:min(320px,calc(100vw - 32px));background:var(--bg);color:var(--fg);border:1px solid var(--fg);padding:16px;font-size:15px;line-height:1.6}
 #a11yp .r{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
 #a11yp button{min-height:44px;min-width:44px;padding:0 12px;background:var(--bg);color:var(--fg);border:1px solid var(--line);font:inherit;font-size:15px;cursor:pointer}
@@ -224,6 +225,15 @@ html{--z:1}.wrap{zoom:var(--z)}
 .lb .lbp,.lb .lbn{top:50%;transform:translateY(-50%);width:48px;height:72px;background:rgba(0,0,0,.45);font-size:42px;z-index:2}
 .lb .lbp{left:6px;right:auto}.lb .lbn{right:6px}
 .acc h2{font-size:18px;margin:34px 0 10px}.acc li{margin:0 0 8px}.acc kbd{border:1px solid var(--line);padding:0 6px;font:inherit;font-size:13px}
+
+.sbtn{font:inherit;background:none;border:0;color:var(--mute);cursor:pointer;padding:0;margin-left:2px}.sbtn:hover{color:var(--fg)}.enl{color:var(--mute);margin-left:4px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;padding-top:8px}.work>section{min-width:0}.wkh{font-size:13px;font-weight:500;letter-spacing:.08em;margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--fg)}.work .plist{padding:6px 0 28px}@media (max-width:799px){.work{grid-template-columns:1fr}}
+.rel{margin-top:56px}.rel ul{list-style:none;margin:0;padding:0}.rel li{margin:0 0 8px}.rel em{font-style:normal;color:var(--mute);margin-right:8px;font-size:13px}.rel a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+#sch{position:fixed;inset:0;z-index:110;background:var(--bg);overflow:auto;padding:max(20px,env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 40px max(20px,env(safe-area-inset-left,0px))}
+#sch .in{max-width:760px;margin:0 auto}#sch input{width:100%;font:inherit;font-size:22px;padding:10px 0;border:0;border-bottom:2px solid var(--fg);background:transparent;color:var(--fg);outline:none}
+#sch .x{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:max(12px,env(safe-area-inset-top,0px));min-width:44px;min-height:44px;font:inherit;font-size:28px;background:none;border:0;color:var(--fg);cursor:pointer}
+#sch ul{list-style:none;margin:18px 0 0;padding:0}#sch li a{display:block;padding:10px 0;border-bottom:1px solid var(--line)}#sch li small{display:block;color:var(--mute);font-size:13px;line-height:1.5}#sch .k{color:var(--mute);font-size:12px;margin-right:8px}
+#sch mark{background:none;color:inherit;text-decoration:underline;text-underline-offset:3px}#sch .none{color:var(--mute);margin-top:18px}
 </style>
 <div class="wrap">
 <a class="skip" href="#" id="skip">본문으로 건너뛰기</a>
@@ -3723,8 +3733,7 @@ html{--z:1}.wrap{zoom:var(--z)}
       "h": "개인전",
       "items": [
         "2023, 〈밤이 쏘다니는 자리〉, 아트숨비센터, 서울시",
-        "2020, 〈Everyday Tomorrow〉, Keep In Touch, 서울시",
-        "2019, 〈Small Language Full Language〉, RAT, 서울시"
+        "2020, 〈Everyday Tomorrow〉, Keep In Touch, 서울시"
       ]
     },
     {
@@ -3737,7 +3746,9 @@ html{--z:1}.wrap{zoom:var(--z)}
         "2022, 〈네거티브 마들렌과 물냄새(프리퀄)〉, 온수공간, 서울시",
         "2020, 〈지나간 글들을 모두 보는 방법〉, 화이트노이즈, 서울시",
         "2020, 〈지나간 글들을 모두 보는 방법 1/3〉, 오시선, 서울시",
-        "2018, 〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 경기문화재단 로비갤러리, 경기도 수원시"
+        "2018, 〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 경기문화재단 로비갤러리, 경기도 수원시",
+        "2017, 〈두근두근 임대아파트〉, 서교예술실험센터, 서울시",
+        "2016, 〈악셀만 밟으면 위험해〉, 공에도사가있다, 서울시"
       ]
     },
     {
@@ -3746,31 +3757,29 @@ html{--z:1}.wrap{zoom:var(--z)}
         "2025, 〈표면없는 두께〉, 영등포아트스퀘어, 서울시",
         "2025, 〈청년 생존기〉, 경기도미술관, 경기도 안산시",
         "2025, 〈가변하는 공간들〉, 고색뉴지엄, 경기도 수원시",
-        "2025, 〈시소 : 일상과 이상 사이, 균형을 그리다〉, 김포아트빌리지 아트센터",
-        "2025, 〈어제의 과거는 미래다〉, 송원아트센터, 서울시",
-        "2017, 〈두근두근 임대아파트〉, 서교예술실험센터, 서울시",
-        "2016, 〈악셀만 밟으면 위험해〉, 인디아트홀 공, 서울시"
+        "2025, 〈시소 : 일상과 이상 사이, 균형을 그리다〉, 김포아트빌리지 아트센터, 경기도 김포시",
+        "2025, 〈어제의 과거는 미래다〉, 송원아트센터, 서울시"
       ]
     },
     {
       "h": "프로젝트",
       "items": [
-        "2025, 〈우리의 다양성에게, 조현정동장애 당사자가 보내는 편지〉, 의정부시",
+        "2025, 〈우리의 다양성에게, 조현정동장애 당사자가 보내는 편지〉, 경기도 의정부시",
         "2021, 〈가상의 ㄱ섬으로부터〉, 출판물, 경기도",
+        "2019, 〈Small Language Full Language〉, RAT, 서울시",
         "2019, 〈Painting Circle〉, Keep in Touch, 서울시",
         "2019, 〈뚜시뚜시 촌촌챤〉, 무병장수 작업실, 서울시",
-        "2018, 〈새로운 시계 좋은 시간〉",
+        "2018, 〈새로운 시계 좋은 시간〉, 김이태 작업실, 경기도 의왕시",
         "2018, 〈Painters by Painters〉, 2W, [온라인 채널](https://indd.adobe.com/view/ed7f4e13-6eaf-404e-93d3-5ea7492d1663)",
         "2018, 〈태양을 떨어트리고 밤으로 향하지 못하게 하였고〉, 경기도 일대",
-        "2018, 〈느슨한 빛은 그들을 밝히고자 하는 의지가 없다〉, 경기도 의왕시",
-        "2016, 〈ART VENDER_밤이오면 당신을 볼 수 없어요〉, 경기청년문화창작소, 경기도 수원시",
-        "2016, 〈청년불판 : 푸른지대 내리면 다사리〉, 경기청년문화창작소, 경기도 수원시",
-        "2016, 〈청년포럼 : 돈〉, 경기청년문화창작소, 경기도 수원시"
+        "2018, 〈느슨한 빛은 그들을 밝히고자 하는 의지가 없다〉, 김이태 작업실, 경기도 의왕시",
+        "2016, 〈ART VENDER_밤이오면 당신을 볼 수 없어요〉, 경기청년문화창작소, 경기도 수원시"
       ]
     },
     {
       "h": "선정",
       "items": [
+        "2026, 〈예술인창작준비금〉, 경기문화재단",
         "2025, 〈현대미술기획전〉, 영등포문화재단",
         "2025, 〈2025아트경기〉, 경기문화재단",
         "2025, 〈기회소득 페스티벌〉, 경기문화재단",
@@ -4572,9 +4581,15 @@ function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {
 var P={};D.projects.forEach(function(p){P[p.id]=p});
 var order=D.projects.map(function(p){return p.id});
 function ft(){document.getElementById('ft').textContent=D.contact.email+' · '+D.contact.ig}
+var RELM={n23:['prl23'],prl23:['n23','t22'],t22:['prl23'],s24:['mnm','arch21'],mnm:['s24','arch21','pg20b','pg20a','sun18','loose18'],arch21:['mnm','s24'],pg20a:['pg20b','mnm'],pg20b:['pg20a','mnm'],sun18:['loose18','mnm'],loose18:['sun18','mnm'],tusi19:['mnm'],e20:['sl19'],sl19:['e20']};
+function relHtml(p){
+ var sc=[];(RELM[p.id]||[]).forEach(function(id){var q=D.projects.filter(function(x){return x.id===id})[0];if(q)sc.push([0,q])});
+ var tx=[];Object.keys(D.texts||{}).forEach(function(id){var t=D.texts[id];if((p.texts||[]).indexOf(id)>=0)return;var hay=(t.t||'')+' '+(t.src||'')+' '+(t.rel||'');if(p.t&&p.t.length>4&&hay.indexOf(p.t)>=0)tx.push([id,t])});
+ if(!sc.length&&!tx.length)return '';
+ return '<section class="rel" aria-label="관련 프로젝트와 글"><h2 class="sh">관련</h2><ul>'+sc.slice(0,3).map(function(x){return '<li><a href="#p-'+x[1].id+'"><em>'+e(x[1].y)+'</em> '+e(x[1].t)+'</a></li>'}).join('')+tx.slice(0,3).map(function(x){return '<li><a href="#t-'+x[0]+'"><em>글</em> '+e(x[1].t)+' — '+e(x[1].a)+'</a></li>'}).join('')+'</ul></section>'}
 function navHtml(cur){
- var it=[['#projects','Projects','home'],['#writing','Writing','writing'],['#painting','Artwork','painting'],['#cv','About','cv'],['#contact','Contact','contact']];
- nav.innerHTML=it.map(function(x){return '<a href="'+x[0]+'"'+(cur===x[2]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('')}
+ var it=[['#projects','Projects','home'],['#work','Work','work'],['#cv','About','cv'],['#contact','Contact','contact']];if(cur==='writing'||cur==='painting')cur='work';
+ nav.innerHTML=it.map(function(x){return '<a href="'+x[0]+'"'+(cur===x[2]?' aria-current="page"':'')+'>'+x[1]+'</a>'}).join('')+'<button type="button" class="sbtn" id="sbtn" aria-haspopup="dialog">Search</button>'}
 function im(f){return /^data:/.test(f)?f:/^\//.test(f)?psrc(f):'i/'+f+'.jpg'}
 function fitc(i){var r=i.naturalWidth/i.naturalHeight;if(i.parentNode&&i.parentNode.tagName==='FIGURE'&&i.parentNode.parentNode.className==='gal')i.parentNode.className=r>=1.3?'w':(r>=0.9?'m':'p')}
 document.addEventListener('error',function(ev){var x=ev.target;if(x&&x.tagName==='IMG'&&x.src.indexOf('/.netlify/images')>-1){var m=x.src.match(/url=([^&]+)/);if(m)x.src=decodeURIComponent(m[1])}},true);
@@ -4729,7 +4744,7 @@ function rough(V,final){
   grp(1.6);mass(980,690,60,24,0);mass(420,430,50,26,-10);mass(1380,260,40,22,25);drip(980,710,120);drip(1010,712,70);drip(420,450,110);hatch(120,600,260,100,70,10)}
  if(cur)G.push(cur);
  var vb=innerWidth<700?'380 0 760 900':'0 0 1600 900';
- var cap=final?'<div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button></div>':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
+ var cap=final?'':'<div class="vsel">'+['e','f','g','h'].map(function(k){return '<a href="#home-'+k+'"'+(V===k?' class="on"':'')+'>'+k.toUpperCase()+' '+({e:'거친 뭉치',f:'거친 간결',g:'거친 풍경',h:'방사 붓질'})[k]+'</a>'}).join('')+'</div>';
  app.innerHTML='<div class="intro" aria-hidden="true"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" focusable="false"><g class="ln">'+G.map(function(g){return g+'</g>'}).join('')+'</g></svg></div>'+cap+'<h1 class="sr">kimetae 김이태</h1>';
  if(final){var bt=document.getElementById('snd');if(bt)bt.addEventListener('click',function(){rough(V,true);scratch(T)});
   try{var AC=window.AudioContext||window.webkitAudioContext;if(AC){var c0=new AC();if(c0.state==='running'){window._ac=c0;scratch(T)}else{c0.close&&c0.close()}}}catch(e){}}
@@ -4791,7 +4806,7 @@ function draw(sound){
  svg+='</g><g class="ln">';
  DR.lines.forEach(function(o,i){var p=o.p,d='M'+p[0]+' '+p[1];for(var k=2;k<p.length;k+=2)d+='L'+p[k]+' '+p[k+1];svg+='<path id="dl'+i+'" d="'+d+'" stroke-width="'+o.w+'"/>'});
  svg+='</g></svg>';
- app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><div class="vsel"><button type="button" id="snd">♪ 소리와 함께 다시 그리기</button> <button type="button" id="vc"></button></div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
+ app.innerHTML='<div class="dr" aria-hidden="true">'+svg+'</div><h1 class="sr">kimetae 김이태</h1><div class="hz" id="hz"></div>';
  /* timeline */
  var lines=DR.lines,fills=DR.fills,LT=[],FT=[],t=0.3,SP=4200;
  lines.forEach(function(o){var du=Math.max(.1,o.l/SP);LT.push([t,du]);t+=du+.006});
@@ -4913,6 +4928,7 @@ function project(id){
  var rt=relTexts(p);
  if(rt)h+='<div class="sec"><div class="lab">관련 글</div><div class="bd rel">'+rt+'</div></div>';
  var i=order.indexOf(id),pv=P[order[i-1]],nx=P[order[i+1]];
+ h+=relHtml(p);
  h+='<nav class="pn" aria-label="프로젝트 이동">'+(pv?'<a href="#p-'+pv.id+'"><small>이전 프로젝트</small>'+e(pv.t)+'</a>':'<span></span>')+(nx?'<a href="#p-'+nx.id+'" style="text-align:right"><small>다음 프로젝트</small>'+e(nx.t)+'</a>':'<span></span>')+'</nav></article>';
  app.innerHTML=h;
 }
@@ -4988,6 +5004,12 @@ function painting(kind,arg){
  var lk2=SL.filter(function(x){return x.k===sn})[0];
  app.innerHTML=tabs+'<div class="yrs"><a href="#painting">← 프로젝트 목록</a><span>'+e(sn)+'</span></div><div class="pt" style="padding-top:24px">'+YL.map(function(g,gi){var c=pcap(g);return '<figure><img '+(gi<3?'fetchpriority="high"':'loading="lazy"')+' decoding="async" data-s="'+e(g.size||'')+'" onload="fitp(this)" data-z="1" src="'+e(msrc2(g.image))+'" data-o="'+e(g.image)+'" onerror="if(this.dataset.o&&this.src.indexOf(this.dataset.o)<0){this.src=this.dataset.o}" alt="'+e(c)+'"><figcaption class="cap">'+e(c)+'</figcaption></figure>'}).join('')+'</div>'+(lk2?'<div class="yrs" style="padding:0 0 64px;justify-content:center"><a href="'+lk2.h+'">'+(lk2.l||'프로젝트 보기 →')+'</a></div>':'');
 }
+function work(){
+ writing();var wl=app.innerHTML;
+ painting('p');var pl=app.innerHTML.replace(/<div class="atabs">.*?<\/div>/,'');
+ painting('d');var dl=app.innerHTML.replace(/<div class="atabs">.*?<\/div>/,'');
+ navHtml('work');document.title='Work — 김이태 Kim E Tae';
+ app.innerHTML='<div class="work"><section aria-labelledby="wk-w"><h2 class="wkh" id="wk-w">Writing</h2>'+wl+'</section><section aria-labelledby="wk-a"><h2 class="wkh" id="wk-a">Artwork</h2><h3 class="gh">Painting</h3>'+pl+'<h3 class="gh">Drawing</h3>'+dl+'</section></div>'}
 function writing(){
  navHtml('writing');document.title='글 — 김이태 Kim E Tae';
  var g={'이야기':[],'편지들':[],'비평':[],'서문':[],'글':[]};
@@ -5042,7 +5064,8 @@ function cv(){
  var S=D.statement||{};
  app.innerHTML='<div style="padding-top:40px"></div>'+
   ((S.bio&&S.bio.length)?'<div class="st"><div class="lab" style="margin-bottom:22px">김이태 (b. 1994)</div>'+S.bio.map(function(x){return '<p>'+e(x).replace('〈스팟라이트, 평평한 무덤들에게〉','<a href="#p-s24" class="cvl">〈스팟라이트, 평평한 무덤들에게〉</a>')+'</p>'}).join('')+'</div>':'')+
-  '<h2 class="sh">CV</h2><div class="cv">'+D.cv.map(function(s){return '<section><h2>'+e(s.h)+'</h2><ul>'+s.items.map(function(x){return '<li>'+cvl(lk(x).replace(/\s*(<a href)/,'<br>$1'))+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'+
+  '<p class="dl2" style="margin:0 0 28px;font-size:14px">내려받기: <a href="/files/kimetae-cv-ko.pdf" class="cvl" style="text-decoration:underline">CV (한국어, PDF)</a> · <a href="/files/kimetae-portfolio.pdf" class="cvl" style="text-decoration:underline">포트폴리오 (PDF, 대용량)</a></p>'+
+  '<h2 class="sh">CV</h2><div class="cv">'+D.cv.map(function(s){return '<section><h2>'+e(s.h)+'</h2><ul>'+s.items.map(function(x){return '<li>'+cvl(lk(x).replace(/\s*(<a href)/,'<br>$1')).replace(/\u3009/g,'<span style="margin-right:-.45em">\u3009</span>')+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'+
   '<div class="st" id="note">'+
   '<h2>〈Everyday Tomorrow〉 작가노트, 2020</h2>'+(S.note||[]).map(function(b){return b.t==='p'?'<p>'+e(b.x)+'</p>':(b.t==='poem'?'<p>'+b.x.map(e).join('<br>')+'</p>':'')}).join('')+'</div>';
 }
@@ -5070,11 +5093,9 @@ function route(){
  var h=location.hash||'#',m;if(h==='#'&&window._dstop&&document.getElementById('dsvg')&&window._rh==='#')return;window._rh=h;stopDraw();document.body.classList.toggle('is-intro',h==='#'||h===''||/^#home-[a-h]$/.test(h));
  if(m=h.match(/^#p-([\w-]+)/))project(m[1]);
  else if(m=h.match(/^#t-([\w-]+)/))text(m[1]);
- else if(h==='#writing')writing();
+ else if(h==='#work'||h==='#writing'||h==='#painting'||h==='#drawing')work();
  else if(m=h.match(/^#drawing-(\d+)$/))painting('d',+m[1]);
  else if(m=h.match(/^#painting-([^\/]+)$/))painting('p',decodeURIComponent(m[1]));
- else if(h==='#painting')painting('p');
- else if(h==='#drawing')painting('d');
  else if(h==='#statement')statement();
  else if(h==='#cv')cv();
  else if(h==='#contact')contact();
@@ -5086,6 +5107,51 @@ function route(){
  window.scrollTo(0,0);ft();
 }
 window.addEventListener('hashchange',route);route();
+ (function(){
+  var bar=document.createElement('div');bar.id='kbar';bar.setAttribute('role','toolbar');bar.setAttribute('aria-label','보조 기능');
+  bar.innerHTML='<button type="button" id="b-tts" aria-pressed="false" title="TTS(음성 읽기)">TTS 꺼짐</button><button type="button" id="b-a11y" aria-expanded="false" aria-controls="a11yp">접근성</button>';
+  document.body.appendChild(bar);
+  var tb=document.getElementById('b-tts');window._voice=false;
+  function tl(){tb.textContent=window._voice?'TTS 켜짐':'TTS 꺼짐';tb.setAttribute('aria-pressed',window._voice?'true':'false')}
+  tb.addEventListener('click',function(){window._voice=!window._voice;try{localStorage.setItem('kt_voice',window._voice?'1':'0')}catch(x){}
+   if(!window._voice){try{speechSynthesis.cancel()}catch(x){}window._spkUntil=0}else{window._spkUntil=0;ttsSay('TTS를 켰습니다.',{pitch:.8,rate:.9,volume:.75})}tl()});
+
+ })();
+
+(function(){
+ var idx=null,ov=null,op=null;
+ function norm(x){return String(x||'').toLowerCase().replace(/\s+/g,' ')}
+ function build(){idx=[];
+  D.projects.forEach(function(p){var mv=(p.meta||[]).map(function(m){return Array.isArray(m)?m[1]:m.value}).join(' ');
+   idx.push({k:'프로젝트',t:p.t,sub:(p.y||'')+(p.en?' · '+p.en:'')+(p.k?' · '+p.k:''),h:'#p-'+p.id,s:norm([p.t,p.en,p.k,p.v,mv,(p.desc||[]).join(' ')].join(' '))})});
+  Object.keys(D.texts||{}).forEach(function(id){var t=D.texts[id],body=(t.b||[]).map(function(b){return Array.isArray(b.x)?b.x.join(' '):(typeof b.x==='string'?b.x:'')}).join(' ');
+   idx.push({k:'글',t:t.t,sub:(t.kind||'')+' · '+(t.a||'')+' · '+(t.y||''),h:'#t-'+id,s:norm([t.t,t.a,t.kind,t.src,body].join(' ')),b:body})});
+  (D.paintings||[]).forEach(function(x){idx.push({k:'회화',t:(x.c||'').split(',')[0],sub:x.c+(x.s?' · '+x.s:''),h:'#painting'+(x.s?'-'+encodeURIComponent(x.s):''),s:norm(x.c+' '+x.s)})});
+  (D.drawings||[]).forEach(function(x){idx.push({k:'드로잉',t:x.title||'',sub:[x.medium,x.year,x.group].filter(Boolean).join(' · '),h:'#drawing',s:norm([x.title,x.medium,x.year,x.group].join(' '))})});
+  (D.cv||[]).forEach(function(sec){(sec.items||[]).forEach(function(it){var tx=String(it).replace(/\[([^\]]*)\]\([^)]*\)/g,'$1');idx.push({k:'CV',t:tx,sub:sec.h,h:'#cv',s:norm(tx+' '+sec.h)})})})}
+ function snip(it,q){if(!it.b)return '';var i=norm(it.b).indexOf(q);if(i<0)return '';var a=Math.max(0,i-30);return '…'+it.b.slice(a,a+90).replace(/</g,'&lt;')+'…'}
+ function find(q,ul,none){q=norm(q).trim();ul.innerHTML='';none.textContent='';if(!q)return;
+  var r=idx.filter(function(it){return it.s.indexOf(q)>=0}).sort(function(a,b){return (b.t.toLowerCase().indexOf(q)>=0)-(a.t.toLowerCase().indexOf(q)>=0)}).slice(0,40);
+  if(!r.length){none.textContent='검색 결과가 없습니다.';return}
+  none.textContent=r.length+'건';
+  ul.innerHTML=r.map(function(it){var sn=snip(it,q);return '<li><a href="'+it.h+'"><span class="k">'+it.k+'</span>'+e(it.t)+'<small>'+e(it.sub)+(sn?'<br>'+sn:'')+'</small></a></li>'}).join('')}
+ function close(){if(ov){ov.remove();ov=null;document.body.style.overflow='';if(op){try{op.focus()}catch(x){}op=null}}}
+ function open(){if(ov)return;if(!idx)build();op=document.activeElement;
+  ov=document.createElement('div');ov.id='sch';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label','사이트 검색');
+  ov.innerHTML='<button type="button" class="x" aria-label="검색 닫기">×</button><div class="in"><label class="sr" for="sq">검색어</label><input id="sq" type="search" placeholder="프로젝트, 글, 작품, CV 검색" autocomplete="off"><div class="none" role="status" aria-live="polite"></div><ul></ul></div>';
+  document.body.appendChild(ov);document.body.style.overflow='hidden';
+  var inp=ov.querySelector('input'),ul=ov.querySelector('ul'),none=ov.querySelector('.none');
+  inp.addEventListener('input',function(){find(inp.value,ul,none)});
+  inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){var a=ul.querySelector('a');if(a){ev.preventDefault();a.click()}}else if(ev.key==='ArrowDown'){var a2=ul.querySelector('a');if(a2){ev.preventDefault();a2.focus()}}});
+  ul.addEventListener('keydown',function(ev){var t=ev.target;if(ev.key==='ArrowDown'){var n=t.parentNode.nextElementSibling;if(n){ev.preventDefault();n.firstChild.focus()}}else if(ev.key==='ArrowUp'){var pr=t.parentNode.previousElementSibling;ev.preventDefault();(pr?pr.firstChild:inp).focus()}});
+  ov.addEventListener('click',function(ev){var t=ev.target;if(t.closest('a')||t.classList.contains('x'))close()});
+  ov.addEventListener('keydown',function(ev){if(ev.key==='Escape'){ev.stopPropagation();close()}});
+  inp.focus()}
+ document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('#sbtn');if(b){ev.preventDefault();open()}});
+ document.addEventListener('keydown',function(ev){if(ev.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement||{}).tagName||'')&&!ov){ev.preventDefault();open()}});
+ window.addEventListener('hashchange',close);
+})();
+
 (function(){
  var RM={};D.projects.forEach(function(p){p.imgs.concat([].concat.apply([],(p.extra||[]).map(function(x){return x.imgs||[]}))).forEach(function(i){RM['/i/'+i.f+'.jpg']=i.r;RM[i.f]=i.r})});
  function jget(n){return fetch('content/'+n+'.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})}
@@ -5129,7 +5195,7 @@ window.addEventListener('hashchange',route);route();
  var live=document.createElement('div');live.className='sr';live.setAttribute('role','status');live.setAttribute('aria-live','polite');document.body.appendChild(live);
  window.addEventListener('hashchange',function(){setTimeout(function(){live.textContent='';live.textContent=document.title+' 페이지로 이동했습니다';try{app.focus({preventScroll:true})}catch(x){}},300)});
  /* 설정 패널 */
- var b=document.createElement('button');b.type='button';b.id='a11yb';b.setAttribute('aria-expanded','false');b.setAttribute('aria-controls','a11yp');b.textContent='접근성';document.body.appendChild(b);
+ var b=document.getElementById('b-a11y');
  var p=document.createElement('div');p.id='a11yp';p.hidden=true;p.setAttribute('role','group');p.setAttribute('aria-label','접근성 설정');
  p.innerHTML='<div class="r"><span id="zl"></span><span><button type="button" id="zm" aria-label="글자 작게">A−</button> <button type="button" id="zp" aria-label="글자 크게">A+</button></span></div>'+
   '<button type="button" class="tg" id="tr" aria-pressed="false">읽기 쉬운 글자 간격</button><button type="button" class="tg" id="ts" aria-pressed="false">애니메이션 멈춤</button>'+
